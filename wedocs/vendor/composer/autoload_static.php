@@ -44,6 +44,8 @@ class ComposerStaticInitce167708e622ee9803b60d71798018ad
         'WeDevs\\WeDocs\\Appsero\\License' => __DIR__ . '/../..' . '/includes/Appsero/License.php',
         'WeDevs\\WeDocs\\Assets' => __DIR__ . '/../..' . '/includes/Assets.php',
         'WeDevs\\WeDocs\\Capability' => __DIR__ . '/../..' . '/includes/Capability.php',
+        'WeDevs\\WeDocs\\DocTrash' => __DIR__ . '/../..' . '/includes/DocTrash.php',
+        'WeDevs\\WeDocs\\DocVisibility' => __DIR__ . '/../..' . '/includes/DocVisibility.php',
         'WeDevs\\WeDocs\\Dokan\\VendorDashboard' => __DIR__ . '/../..' . '/includes/Dokan/VendorDashboard.php',
         'WeDevs\\WeDocs\\Elementor' => __DIR__ . '/../..' . '/includes/Elementor.php',
         'WeDevs\\WeDocs\\Elementor\\Widgets\\DocNavigation' => __DIR__ . '/../..' . '/includes/Elementor/Widgets/DocNavigation.php',

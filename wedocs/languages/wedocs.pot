@@ -2,14 +2,14 @@
 # This file is distributed under the GPL2.
 msgid ""
 msgstr ""
-"Project-Id-Version: weDocs 2.6.1\n"
+"Project-Id-Version: weDocs 2.6.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wedocs-plugin\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-19T11:39:13+00:00\n"
+"POT-Creation-Date: 2026-11-04T05:25:25+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wedocs\n"
@@ -103,26 +103,26 @@ msgid "Docs pagination"
 msgstr ""
 
 #. translators: %s: formatted date
-#: assets/build/blocks/HelpfulModal/render.php:252
-#: src/blocks/HelpfulModal/render.php:252
+#: assets/build/blocks/HelpfulModal/render.php:257
+#: src/blocks/HelpfulModal/render.php:257
 #: templates/single-docs.php:152
 #: assets/build/index.js:2
 #: assets/build/index.js:3
-#: src/components/DocListing/ArticleChildrens.js:236
-#: src/components/DocListing/SectionArticles.js:333
+#: src/components/DocListing/ArticleChildrens.js:237
+#: src/components/DocListing/SectionArticles.js:334
 #, php-format,js-format
 msgid "Updated on %s"
 msgstr ""
 
 #. translators: %s: formatted date
-#: assets/build/blocks/HelpfulModal/render.php:282
-#: src/blocks/HelpfulModal/render.php:282
+#: assets/build/blocks/HelpfulModal/render.php:287
+#: src/blocks/HelpfulModal/render.php:287
 #, php-format
 msgid "Last updated: %s"
 msgstr ""
 
-#: assets/build/blocks/PrintButton/render.php:26
-#: src/blocks/PrintButton/render.php:26
+#: assets/build/blocks/PrintButton/render.php:31
+#: src/blocks/PrintButton/render.php:31
 #: assets/build/block.js:1
 #: assets/build/blocks/PrintButton/index.js:1
 #: src/blocks/PrintButton/edit.js:68
@@ -132,12 +132,12 @@ msgstr ""
 msgid "Print"
 msgstr ""
 
-#: assets/build/blocks/PrintButton/render.php:87
-#: assets/build/blocks/PrintButton/render.php:101
-#: assets/build/blocks/PrintButton/render.php:115
-#: src/blocks/PrintButton/render.php:87
-#: src/blocks/PrintButton/render.php:101
-#: src/blocks/PrintButton/render.php:115
+#: assets/build/blocks/PrintButton/render.php:92
+#: assets/build/blocks/PrintButton/render.php:106
+#: assets/build/blocks/PrintButton/render.php:120
+#: src/blocks/PrintButton/render.php:92
+#: src/blocks/PrintButton/render.php:106
+#: src/blocks/PrintButton/render.php:120
 #: templates/single-docs.php:84
 msgid "Print this article"
 msgstr ""
@@ -166,54 +166,54 @@ msgstr ""
 msgid "Search documentation"
 msgstr ""
 
-#: assets/build/blocks/QuickSearch/render.php:492
-#: assets/build/blocks/QuickSearch/render.php:601
-#: assets/build/blocks/QuickSearch/render.php:775
+#: assets/build/blocks/QuickSearch/render.php:493
+#: assets/build/blocks/QuickSearch/render.php:605
+#: assets/build/blocks/QuickSearch/render.php:779
 #: assets/build/blocks/QuickSearch/templates/empty-state.php:14
-#: src/blocks/QuickSearch/render.php:492
-#: src/blocks/QuickSearch/render.php:601
-#: src/blocks/QuickSearch/render.php:775
+#: src/blocks/QuickSearch/render.php:493
+#: src/blocks/QuickSearch/render.php:605
+#: src/blocks/QuickSearch/render.php:779
 #: src/blocks/QuickSearch/templates/empty-state.php:14
 msgid "Type at least 2 characters to search..."
 msgstr ""
 
-#: assets/build/blocks/QuickSearch/render.php:526
-#: src/blocks/QuickSearch/render.php:526
+#: assets/build/blocks/QuickSearch/render.php:527
+#: src/blocks/QuickSearch/render.php:527
 msgid "Search modal opened. Use arrow keys to navigate results, Enter to select, Escape to close."
 msgstr ""
 
-#: assets/build/blocks/QuickSearch/render.php:609
-#: src/blocks/QuickSearch/render.php:609
+#: assets/build/blocks/QuickSearch/render.php:613
+#: src/blocks/QuickSearch/render.php:613
 msgid "Searching..."
 msgstr ""
 
-#: assets/build/blocks/QuickSearch/render.php:663
-#: src/blocks/QuickSearch/render.php:663
+#: assets/build/blocks/QuickSearch/render.php:667
+#: src/blocks/QuickSearch/render.php:667
 msgid "No results found."
 msgstr ""
 
-#: assets/build/blocks/QuickSearch/render.php:665
-#: src/blocks/QuickSearch/render.php:665
+#: assets/build/blocks/QuickSearch/render.php:669
+#: src/blocks/QuickSearch/render.php:669
 msgid "Found"
 msgstr ""
 
-#: assets/build/blocks/QuickSearch/render.php:665
-#: src/blocks/QuickSearch/render.php:665
+#: assets/build/blocks/QuickSearch/render.php:669
+#: src/blocks/QuickSearch/render.php:669
 msgid "results"
 msgstr ""
 
-#: assets/build/blocks/QuickSearch/render.php:665
-#: src/blocks/QuickSearch/render.php:665
+#: assets/build/blocks/QuickSearch/render.php:669
+#: src/blocks/QuickSearch/render.php:669
 msgid "Use arrow keys to navigate."
 msgstr ""
 
-#: assets/build/blocks/QuickSearch/render.php:676
-#: src/blocks/QuickSearch/render.php:676
+#: assets/build/blocks/QuickSearch/render.php:680
+#: src/blocks/QuickSearch/render.php:680
 msgid "Search failed. Please try again."
 msgstr ""
 
 #: assets/build/blocks/QuickSearch/templates/search-results.php:17
-#: includes/Ajax.php:640
+#: includes/Ajax.php:649
 #: src/blocks/QuickSearch/templates/search-results.php:17
 msgid "No results found. Try different keywords."
 msgstr ""
@@ -227,43 +227,43 @@ msgstr ""
 msgid "No documentation sections found."
 msgstr ""
 
-#: assets/build/blocks/SocialShare/render.php:130
-#: src/blocks/SocialShare/render.php:130
+#: assets/build/blocks/SocialShare/render.php:135
+#: src/blocks/SocialShare/render.php:135
 #: assets/build/block.js:1
 #: assets/build/blocks/SocialShare/index.js:1
 #: src/blocks/SocialShare/edit.js:212
 msgid "Facebook"
 msgstr ""
 
-#: assets/build/blocks/SocialShare/render.php:131
-#: src/blocks/SocialShare/render.php:131
+#: assets/build/blocks/SocialShare/render.php:136
+#: src/blocks/SocialShare/render.php:136
 msgid "Twitter"
 msgstr ""
 
-#: assets/build/blocks/SocialShare/render.php:132
-#: src/blocks/SocialShare/render.php:132
+#: assets/build/blocks/SocialShare/render.php:137
+#: src/blocks/SocialShare/render.php:137
 #: assets/build/block.js:1
 #: assets/build/blocks/SocialShare/index.js:1
 #: src/blocks/SocialShare/edit.js:226
 msgid "LinkedIn"
 msgstr ""
 
-#: assets/build/blocks/SocialShare/render.php:133
-#: src/blocks/SocialShare/render.php:133
+#: assets/build/blocks/SocialShare/render.php:138
+#: src/blocks/SocialShare/render.php:138
 #: assets/build/block.js:1
 #: assets/build/blocks/SocialShare/index.js:1
 #: src/blocks/SocialShare/edit.js:233
 msgid "Pinterest"
 msgstr ""
 
-#: assets/build/blocks/SocialShare/render.php:165
-#: assets/build/blocks/SocialShare/render.php:185
-#: assets/build/blocks/SocialShare/render.php:205
-#: assets/build/blocks/SocialShare/render.php:225
-#: src/blocks/SocialShare/render.php:165
-#: src/blocks/SocialShare/render.php:185
-#: src/blocks/SocialShare/render.php:205
-#: src/blocks/SocialShare/render.php:225
+#: assets/build/blocks/SocialShare/render.php:170
+#: assets/build/blocks/SocialShare/render.php:190
+#: assets/build/blocks/SocialShare/render.php:210
+#: assets/build/blocks/SocialShare/render.php:230
+#: src/blocks/SocialShare/render.php:170
+#: src/blocks/SocialShare/render.php:190
+#: src/blocks/SocialShare/render.php:210
+#: src/blocks/SocialShare/render.php:230
 #, php-format
 msgid "Share on %s"
 msgstr ""
@@ -320,7 +320,7 @@ msgstr ""
 #: assets/build/upsell.js:1
 #: src/components/Premium/index.js:339
 #: src/components/ProPreviews/ChangelogSettings.js:15
-#: src/components/Settings/ShortcodeSettings.js:157
+#: src/components/Settings/ShortcodeSettings.js:165
 msgid "Pro"
 msgstr ""
 
@@ -331,11 +331,11 @@ msgstr ""
 msgid "Changelogs"
 msgstr ""
 
-#: includes/Admin/Docs_List_Table.php:27
+#: includes/Admin/Docs_List_Table.php:34
 msgid "Helpfulness"
 msgstr ""
 
-#: includes/Admin/Docs_List_Table.php:77
+#: includes/Admin/Docs_List_Table.php:84
 msgid "Votes"
 msgstr ""
 
@@ -377,7 +377,7 @@ msgid "Premium"
 msgstr ""
 
 #: includes/Admin/Migrate.php:65
-#: includes/Ajax.php:476
+#: includes/Ajax.php:485
 msgid "Security verification failed."
 msgstr ""
 
@@ -414,105 +414,108 @@ msgstr ""
 msgid "Unauthorized operation"
 msgstr ""
 
-#: includes/Ajax.php:130
+#: includes/Ajax.php:110
 msgid "Unauthorized access."
 msgstr ""
 
-#: includes/Ajax.php:196
+#: includes/Ajax.php:200
 msgid "Invalid post."
 msgstr ""
 
-#: includes/Ajax.php:201
-#: includes/Ajax.php:536
-#: includes/API/API.php:1329
+#: includes/Ajax.php:205
+#: includes/Ajax.php:545
+#: includes/API/API.php:1380
+#: includes/API/API.php:1396
 msgid "Sorry, we have already recorded your feedback!"
 msgstr ""
 
-#: includes/Ajax.php:216
+#: includes/Ajax.php:220
 msgid "Thanks for your feedback!"
 msgstr ""
 
-#: includes/Ajax.php:237
+#: includes/Ajax.php:241
 msgid "Please enter a valid email address."
 msgstr ""
 
-#: includes/Ajax.php:244
+#: includes/Ajax.php:248
 msgid "Please provide a subject line."
 msgstr ""
 
-#: includes/Ajax.php:248
+#: includes/Ajax.php:252
 msgid "Please provide the message details."
 msgstr ""
 
-#: includes/Ajax.php:253
+#: includes/Ajax.php:257
+#: includes/Ajax.php:743
+#: includes/Ajax.php:787
+#: includes/API/API.php:1008
+#: includes/API/API.php:3231
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: includes/Ajax.php:262
 msgid "Thanks for your feedback."
 msgstr ""
 
-#: includes/Ajax.php:389
+#: includes/Ajax.php:398
 msgid "No more docs found."
 msgstr ""
 
-#: includes/Ajax.php:487
+#: includes/Ajax.php:496
 msgid "Invalid voting data."
 msgstr ""
 
-#: includes/Ajax.php:494
-#: includes/Ajax.php:680
-#: includes/Ajax.php:746
+#: includes/Ajax.php:503
+#: includes/Ajax.php:689
+#: includes/Ajax.php:755
 msgid "Invalid post type."
 msgstr ""
 
-#: includes/Ajax.php:505
+#: includes/Ajax.php:514
 msgid "You must be logged in to vote."
 msgstr ""
 
-#: includes/Ajax.php:570
+#: includes/Ajax.php:579
 #: includes/Elementor/Widgets/WasThisHelpful.php:104
 msgid "Thank you for your feedback!"
 msgstr ""
 
-#: includes/Ajax.php:607
+#: includes/Ajax.php:616
 msgid "Query must be at least 2 characters long."
 msgstr ""
 
-#: includes/Ajax.php:657
+#: includes/Ajax.php:666
 msgid "Template not found."
 msgstr ""
 
-#: includes/Ajax.php:675
+#: includes/Ajax.php:684
 msgid "Invalid vote."
 msgstr ""
 
-#: includes/Ajax.php:701
+#: includes/Ajax.php:710
 msgid "You have already voted on this article."
 msgstr ""
 
-#: includes/Ajax.php:734
-#: includes/Ajax.php:778
-#: includes/API/API.php:3055
-msgid "Too many requests. Please try again later."
-msgstr ""
-
-#: includes/Ajax.php:741
+#: includes/Ajax.php:750
 msgid "Invalid feedback."
 msgstr ""
 
-#: includes/Ajax.php:772
+#: includes/Ajax.php:781
 msgid "Security check failed."
 msgstr ""
 
-#: includes/Ajax.php:791
+#: includes/Ajax.php:800
 msgid "Message is required."
 msgstr ""
 
 #. translators: %s: title of the page the request was sent from.
-#: includes/Ajax.php:805
+#: includes/Ajax.php:814
 #, php-format
 msgid "[weDocs] Support request from %s"
 msgstr ""
 
 #. translators: %s: submitted name.
-#: includes/Ajax.php:808
+#: includes/Ajax.php:817
 #, php-format
 msgid ""
 "Name: %s\n"
@@ -521,13 +524,13 @@ msgstr ""
 
 #. translators: %s: submitted name.
 #. translators: %s: submitted email address.
-#: includes/Ajax.php:808
-#: includes/Ajax.php:810
+#: includes/Ajax.php:817
+#: includes/Ajax.php:819
 msgid "Not provided"
 msgstr ""
 
 #. translators: %s: submitted email address.
-#: includes/Ajax.php:810
+#: includes/Ajax.php:819
 #, php-format
 msgid ""
 "Email: %s\n"
@@ -535,7 +538,7 @@ msgid ""
 msgstr ""
 
 #. translators: 1: page title, 2: page URL.
-#: includes/Ajax.php:812
+#: includes/Ajax.php:821
 #, php-format
 msgid ""
 "Page: %1$s (%2$s)\n"
@@ -544,372 +547,390 @@ msgid ""
 msgstr ""
 
 #. translators: %s: submitted message body.
-#: includes/Ajax.php:814
+#: includes/Ajax.php:823
 #, php-format
 msgid ""
 "Message:\n"
 "%s"
 msgstr ""
 
-#: includes/Ajax.php:836
+#: includes/Ajax.php:845
 msgid "Failed to send email. Please try again."
 msgstr ""
 
-#: includes/Ajax.php:950
+#: includes/Ajax.php:959
 #: includes/Elementor/Widgets/NeedHelp.php:21
 msgid "weDocs - Need More Help"
 msgstr ""
 
-#: includes/Analytics.php:268
+#: includes/Analytics.php:274
 msgid "(no title)"
 msgstr ""
 
-#: includes/API/API.php:138
+#: includes/API/API.php:136
+msgid "Scope under which the request is made; determines fields present in response."
+msgstr ""
+
+#: includes/API/API.php:146
 msgid "Limit results to those matching a string."
 msgstr ""
 
-#: includes/API/API.php:145
+#: includes/API/API.php:153
 msgid "The ID for the parent of the object."
 msgstr ""
 
-#: includes/API/API.php:150
+#: includes/API/API.php:158
 msgid "Current page of the collection."
 msgstr ""
 
-#: includes/API/API.php:158
+#: includes/API/API.php:166
 msgid "Maximum number of items to be returned in result set."
 msgstr ""
 
-#: includes/API/API.php:189
+#: includes/API/API.php:197
 msgid "Documentations data"
 msgstr ""
 
-#: includes/API/API.php:223
+#: includes/API/API.php:231
 msgid "Collective documents object"
 msgstr ""
 
-#: includes/API/API.php:293
+#: includes/API/API.php:304
 msgid "Array of attachment IDs for vision analysis."
 msgstr ""
 
-#: includes/API/API.php:329
+#: includes/API/API.php:340
 msgid "Images parameter must be an array."
 msgstr ""
 
 #. translators: %d: array index
-#: includes/API/API.php:354
+#: includes/API/API.php:365
 #, php-format
 msgid "Image at index %d must be an integer ID or object with id property. Example: [759] or [{\"id\": 759}]"
 msgstr ""
 
 #. translators: %d: array index
-#: includes/API/API.php:367
+#: includes/API/API.php:378
 #, php-format
 msgid "Invalid attachment ID at index %d."
 msgstr ""
 
 #. translators: %d: attachment ID
-#: includes/API/API.php:380
+#: includes/API/API.php:391
 #, php-format
 msgid "Attachment ID %d is not a valid image or does not exist."
 msgstr ""
 
-#: includes/API/API.php:549
-#: includes/API/API.php:854
-#: includes/API/API.php:882
-#: includes/API/API.php:947
+#: includes/API/API.php:560
+#: includes/API/API.php:865
+#: includes/API/API.php:893
+#: includes/API/API.php:986
 msgid "Unauthorized permission error"
 msgstr ""
 
-#: includes/API/API.php:850
-#: includes/API/API.php:877
-#: includes/API/API.php:1311
+#: includes/API/API.php:861
+#: includes/API/API.php:888
+#: includes/API/API.php:1374
 msgid "You are not currently logged in."
 msgstr ""
 
-#: includes/API/API.php:858
-#: includes/API/API.php:887
+#: includes/API/API.php:869
+#: includes/API/API.php:898
 msgid "Currently sortable status not given"
 msgstr ""
 
-#: includes/API/API.php:1204
+#: includes/API/API.php:938
+msgid "Invalid documentation status."
+msgstr ""
+
+#: includes/API/API.php:1003
+msgid "Invalid doc ID."
+msgstr ""
+
+#: includes/API/API.php:1251
 msgid "The page number requested is larger than the number of pages available."
 msgstr ""
 
-#: includes/API/API.php:1290
+#: includes/API/API.php:1339
 msgid "No name given"
 msgstr ""
 
-#: includes/API/API.php:1294
+#: includes/API/API.php:1343
 msgid "No email given"
 msgstr ""
 
-#: includes/API/API.php:1320
+#: includes/API/API.php:1365
 msgid "Doc status not valid for update helpful data"
 msgstr ""
 
-#: includes/API/API.php:1363
-#: includes/API/API.php:1377
-#: includes/API/API.php:1386
-#: includes/API/API.php:1396
+#: includes/API/API.php:1430
+#: includes/API/API.php:1444
+#: includes/API/API.php:1453
+#: includes/API/API.php:1463
 msgid "Sorry, you are not allowed to view this documentation."
 msgstr ""
 
-#: includes/API/API.php:1441
+#: includes/API/API.php:1512
 msgid "You cannot delete the documentation resource."
 msgstr ""
 
-#: includes/API/API.php:1462
+#: includes/API/API.php:1532
 msgid "Invalid Documentation."
 msgstr ""
 
-#: includes/API/API.php:1506
+#: includes/API/API.php:1581
 msgid "You cannot see promotion notices."
 msgstr ""
 
-#: includes/API/API.php:1599
+#: includes/API/API.php:1686
 msgid "You do not have permission to generate AI content."
 msgstr ""
 
-#: includes/API/API.php:1621
-#: includes/API/API.php:1991
+#: includes/API/API.php:1708
+#: includes/API/API.php:2078
 msgid "AI image analysis is a pro feature. Please upgrade to weDocs Pro to use this feature."
 msgstr ""
 
-#: includes/API/API.php:1629
+#: includes/API/API.php:1716
 msgid "You do not have permission to upload images."
 msgstr ""
 
-#: includes/API/API.php:1637
+#: includes/API/API.php:1724
 msgid "You do not have permission to upload files."
 msgstr ""
 
-#: includes/API/API.php:1664
+#: includes/API/API.php:1751
 msgid "No image file provided."
 msgstr ""
 
-#: includes/API/API.php:1718
+#: includes/API/API.php:1805
 msgid "File type validation failed. The file may be corrupted or malicious."
 msgstr ""
 
-#: includes/API/API.php:1731
+#: includes/API/API.php:1818
 msgid "Could not determine file type."
 msgstr ""
 
-#: includes/API/API.php:1740
+#: includes/API/API.php:1827
 msgid "Only PNG, JPG, and WEBP images are allowed."
 msgstr ""
 
-#: includes/API/API.php:1750
+#: includes/API/API.php:1837
 msgid "File is not a valid image."
 msgstr ""
 
-#: includes/API/API.php:1759
+#: includes/API/API.php:1846
 msgid "Image dimensions are too large. Maximum 10000x10000 pixels."
 msgstr ""
 
 #. translators: %s: Maximum file size in MB or KB
-#: includes/API/API.php:1779
+#: includes/API/API.php:1866
 #, php-format
 msgid "Image must be under %s."
 msgstr ""
 
-#: includes/API/API.php:1965
+#: includes/API/API.php:2052
 msgid "Max tokens must be between 1 and 8000."
 msgstr ""
 
-#: includes/API/API.php:1973
+#: includes/API/API.php:2060
 msgid "Temperature must be between 0.0 and 2.0."
 msgstr ""
 
-#: includes/API/API.php:1982
+#: includes/API/API.php:2069
 msgid "Maximum 5 images allowed."
 msgstr ""
 
 #. translators: %d: attachment ID
-#: includes/API/API.php:2008
+#: includes/API/API.php:2095
 #, php-format
 msgid "Attachment ID %d not found."
 msgstr ""
 
 #. translators: %d: attachment ID
-#: includes/API/API.php:2021
+#: includes/API/API.php:2108
 #, php-format
 msgid "You do not have permission to analyze attachment ID %d."
 msgstr ""
 
-#: includes/API/API.php:2036
-#: includes/API/API.php:3109
+#: includes/API/API.php:2123
+#: includes/API/API.php:3285
 msgid "AI settings are not configured."
 msgstr ""
 
-#: includes/API/API.php:2050
-#: includes/API/API.php:3120
+#: includes/API/API.php:2137
+#: includes/API/API.php:3296
 msgid "AI provider is not configured or API key is missing."
 msgstr ""
 
-#: includes/API/API.php:2062
-#: includes/API/API.php:3131
+#: includes/API/API.php:2149
+#: includes/API/API.php:3307
 msgid "Invalid AI provider specified."
 msgstr ""
 
-#: includes/API/API.php:2072
-#: includes/API/API.php:3141
+#: includes/API/API.php:2165
+#: includes/API/API.php:3317
 msgid "AI model is not specified."
 msgstr ""
 
-#: includes/API/API.php:2084
+#: includes/API/API.php:2177
 msgid "Selected model does not support image analysis. Please select a vision-capable model."
 msgstr ""
 
-#: includes/API/API.php:2098
+#: includes/API/API.php:2191
 msgid "You are an expert documentation assistant. Generate detailed, comprehensive, and well-structured documentation using HTML tags (h2, h3, h4, p, ul, ol, strong, code, span class='highlight'). Adapt your tone and style to match the content type — technical, informational, policy, or general. Write thorough content with multiple paragraphs per section, aiming for depth and completeness. If screenshots are provided, use them to understand the context and write accurately — but never include image tags in your output. Only return the inner HTML content body, no document structure tags. Follow the user's instructions as the primary directive for what to generate."
 msgstr ""
 
-#: includes/API/API.php:2161
+#: includes/API/API.php:2254
 msgid "The request took too long to complete. Please try again with a shorter prompt."
 msgstr ""
 
-#: includes/API/API.php:2205
+#: includes/API/API.php:2298
 msgid "Unsupported AI provider"
 msgstr ""
 
-#: includes/API/API.php:2231
+#: includes/API/API.php:2324
 msgid "OpenAI API key is missing or invalid"
 msgstr ""
 
-#: includes/API/API.php:2310
-#: includes/API/API.php:2431
-#: includes/API/API.php:2544
+#: includes/API/API.php:2403
+#: includes/API/API.php:2525
+#: includes/API/API.php:2660
 msgid "The request took too long. Please try again with a shorter prompt or check your connection."
 msgstr ""
 
-#: includes/API/API.php:2313
+#: includes/API/API.php:2406
 #, php-format
 msgid "OpenAI API error: %s"
 msgstr ""
 
-#: includes/API/API.php:2332
+#: includes/API/API.php:2426
 msgid "Invalid OpenAI API response"
 msgstr ""
 
-#: includes/API/API.php:2358
+#: includes/API/API.php:2452
 msgid "Anthropic API key is missing or invalid"
 msgstr ""
 
-#: includes/API/API.php:2434
+#: includes/API/API.php:2528
 #, php-format
 msgid "Anthropic API error: %s"
 msgstr ""
 
-#: includes/API/API.php:2453
+#: includes/API/API.php:2548
 msgid "Invalid Anthropic API response"
 msgstr ""
 
-#: includes/API/API.php:2479
+#: includes/API/API.php:2574
 msgid "Google API key is missing or invalid"
 msgstr ""
 
-#: includes/API/API.php:2547
+#: includes/API/API.php:2663
 #, php-format
 msgid "Google API error: %s"
 msgstr ""
 
-#: includes/API/API.php:2556
+#: includes/API/API.php:2672
 msgid "Google API request failed"
 msgstr ""
 
-#: includes/API/API.php:2567
+#: includes/API/API.php:2691
 msgid "Invalid Google API response"
 msgstr ""
 
-#: includes/API/API.php:2583
+#: includes/API/API.php:2707
 #, php-format
 msgid "%s API request failed"
 msgstr ""
 
-#: includes/API/API.php:2588
-#: includes/API/API.php:2593
+#: includes/API/API.php:2712
+#: includes/API/API.php:2717
 #, php-format
 msgid "Invalid %s API key. Please check your API key in the AI settings."
 msgstr ""
 
-#: includes/API/API.php:2590
-#: includes/API/API.php:2595
+#: includes/API/API.php:2714
+#: includes/API/API.php:2719
 #, php-format
 msgid "Authentication failed. Please verify your %s API key is correct."
 msgstr ""
 
-#: includes/API/API.php:2597
+#: includes/API/API.php:2721
 msgid "Rate limit exceeded. Please wait a moment and try again."
 msgstr ""
 
-#: includes/API/API.php:2599
+#: includes/API/API.php:2723
 #, php-format
 msgid "%s service is temporarily unavailable. Please try again later."
 msgstr ""
 
-#: includes/API/API.php:2603
+#: includes/API/API.php:2727
 #, php-format
 msgid "%s API error: %s"
 msgstr ""
 
-#: includes/API/API.php:2631
+#: includes/API/API.php:2755
 msgid "Invalid AI provider."
 msgstr ""
 
-#: includes/API/API.php:2727
+#: includes/API/API.php:2851
 msgid "Dynamic model listing is not supported for this provider."
 msgstr ""
 
 #. translators: %d: HTTP status code
-#: includes/API/API.php:2763
+#: includes/API/API.php:2887
 #, php-format
 msgid "OpenAI API returned HTTP %d."
 msgstr ""
 
 #. translators: %d: HTTP status code
-#: includes/API/API.php:2846
+#: includes/API/API.php:2970
 #, php-format
 msgid "Anthropic API returned HTTP %d."
 msgstr ""
 
 #. translators: %d: HTTP status code
-#: includes/API/API.php:2899
+#: includes/API/API.php:3023
 #, php-format
 msgid "Google API returned HTTP %d."
 msgstr ""
 
-#: includes/API/API.php:2951
-#: includes/API/API.php:2981
-#: includes/API/API.php:3010
-#: includes/API/API.php:3040
-#: includes/API/API.php:3077
+#: includes/API/API.php:3075
+#: includes/API/API.php:3105
+#: includes/API/API.php:3134
+#: includes/API/API.php:3173
+#: includes/API/API.php:3189
+#: includes/API/API.php:3216
+#: includes/API/API.php:3253
 msgid "Invalid documentation post."
 msgstr ""
 
-#: includes/API/API.php:2990
+#: includes/API/API.php:3114
 msgid "Summary saved successfully."
 msgstr ""
 
-#: includes/API/API.php:3019
+#: includes/API/API.php:3143
 msgid "Summary deleted successfully."
 msgstr ""
 
-#: includes/API/API.php:3050
+#: includes/API/API.php:3193
+msgid "You are not allowed to change this summary."
+msgstr ""
+
+#: includes/API/API.php:3226
 msgid "You are not allowed to generate this summary."
 msgstr ""
 
-#: includes/API/API.php:3089
+#: includes/API/API.php:3265
 msgid "Cannot generate summary for empty content."
 msgstr ""
 
-#: includes/API/API.php:3096
+#: includes/API/API.php:3272
 #, php-format
 msgid "Please create a concise summary (2-3 sentences, maximum 150 words) of the following documentation article titled \"%s\":\\n\\n%s"
 msgstr ""
 
-#: includes/API/API.php:3101
+#: includes/API/API.php:3277
 msgid "You are a technical documentation assistant. Create concise, accurate summaries that capture the key points of documentation articles. Keep summaries brief and to the point."
 msgstr ""
 
@@ -921,12 +942,13 @@ msgstr ""
 msgid "Upgrader version"
 msgstr ""
 
-#: includes/API/SettingsApi.php:117
-#: includes/API/SettingsApi.php:134
+#: includes/API/SettingsApi.php:138
+#: includes/API/SettingsApi.php:155
+#: includes/DocVisibility.php:187
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
 
-#: includes/API/SettingsApi.php:138
+#: includes/API/SettingsApi.php:159
 msgid "No settings request found"
 msgstr ""
 
@@ -1162,7 +1184,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:274
 #: src/blocks/components/BackgroundControl.js:46
 #: src/blocks/Contributors/edit-old.js:274
-#: src/blocks/Contributors/edit.js:598
+#: src/blocks/Contributors/edit.js:616
 #: src/blocks/DocsGrid/StyleControls.js:400
 #: src/blocks/HelpfulFeedback/edit.js:210
 #: src/blocks/PrintButton/Inspector.js:62
@@ -1613,7 +1635,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:179
 #: src/blocks/AdvanceContributors/edit.js:372
 #: src/blocks/Contributors/edit-old.js:179
-#: src/blocks/Contributors/edit.js:409
+#: src/blocks/Contributors/edit.js:427
 #: src/components/Dashboard/index.js:247
 msgid "Title"
 msgstr ""
@@ -2563,6 +2585,8 @@ msgid "Page %d of %d"
 msgstr ""
 
 #: includes/Elementor/Widgets/DocsGrid.php:3499
+#: assets/build/index.js:3
+#: src/components/Settings/SaveButton.js:13
 msgid "Loading..."
 msgstr ""
 
@@ -2797,7 +2821,7 @@ msgstr ""
 
 #: includes/Elementor/Widgets/NeedHelp.php:59
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:266
+#: src/components/Settings/ShortcodeSettings.js:274
 msgid "Description"
 msgstr ""
 
@@ -2958,8 +2982,8 @@ msgstr ""
 msgid "Sending..."
 msgstr ""
 
-#: includes/Elementor/Widgets/NeedHelp.php:831
-#: includes/Elementor/Widgets/NeedHelp.php:836
+#: includes/Elementor/Widgets/NeedHelp.php:830
+#: includes/Elementor/Widgets/NeedHelp.php:835
 #: assets/build/faq.js:1
 #: src/faq/utils/toast.js:47
 msgid "Something went wrong. Please try again."
@@ -3110,8 +3134,8 @@ msgid "No Results Message"
 msgstr ""
 
 #: includes/Elementor/Widgets/SearchModal.php:147
-#: includes/Frontend.php:110
-#: includes/Frontend.php:122
+#: includes/Frontend.php:113
+#: includes/Frontend.php:125
 msgid "Your search didn't match any documents"
 msgstr ""
 
@@ -3120,8 +3144,8 @@ msgid "Blank Search Message"
 msgstr ""
 
 #: includes/Elementor/Widgets/SearchModal.php:156
-#: includes/Frontend.php:109
-#: includes/Frontend.php:121
+#: includes/Frontend.php:112
+#: includes/Frontend.php:124
 #: templates/modals/search-modal.php:49
 msgid "Search field cannot be blank"
 msgstr ""
@@ -3161,7 +3185,7 @@ msgstr ""
 
 #: includes/Elementor/Widgets/TableOfContents.php:83
 #: includes/Elementor/Widgets/TableOfContents.php:507
-#: includes/Elementor/Widgets/TableOfContents.php:931
+#: includes/Elementor/Widgets/TableOfContents.php:934
 msgid "On This Page"
 msgstr ""
 
@@ -3246,7 +3270,7 @@ msgstr ""
 msgid "Preview: This widget extracts headings from your content. Add H2, H3 headings to see them here."
 msgstr ""
 
-#: includes/Elementor/Widgets/TableOfContents.php:996
+#: includes/Elementor/Widgets/TableOfContents.php:999
 msgid "Preview: This widget will show headings from your page content."
 msgstr ""
 
@@ -3366,18 +3390,18 @@ msgstr ""
 msgid "Submit Feedback"
 msgstr ""
 
-#: includes/Frontend.php:101
-#: includes/Frontend.php:117
-msgid "Powered by weDocs plugin for WordPress"
-msgstr ""
-
-#: includes/Frontend.php:108
+#: includes/Frontend.php:104
 #: includes/Frontend.php:120
-msgid "Doc: "
+msgid "Powered by weDocs plugin for WordPress"
 msgstr ""
 
 #: includes/Frontend.php:111
 #: includes/Frontend.php:123
+msgid "Doc: "
+msgstr ""
+
+#: includes/Frontend.php:114
+#: includes/Frontend.php:126
 msgid "Section: "
 msgstr ""
 
@@ -3390,122 +3414,124 @@ msgstr ""
 msgid "[%1$s] New Doc Feedback: \"%2$s\""
 msgstr ""
 
-#: includes/functions.php:690
+#. translators: %s: doc title.
+#: includes/functions.php:692
 #, php-format
 msgid "New feedback on your doc \"%s\""
 msgstr ""
 
-#: includes/functions.php:691
+#. translators: %s: doc title.
+#: includes/functions.php:693
 #, php-format
 msgid "Author: %1$s (IP: %2$s)"
 msgstr ""
 
-#: includes/functions.php:692
+#: includes/functions.php:694
 #, php-format
 msgid "Email: %s"
 msgstr ""
 
-#: includes/functions.php:693
+#: includes/functions.php:695
 #, php-format
 msgid "Feedback: %s"
 msgstr ""
 
-#: includes/functions.php:694
+#: includes/functions.php:696
 #, php-format
 msgid "Doc Permalink: %s"
 msgstr ""
 
-#: includes/functions.php:695
+#: includes/functions.php:697
 #, php-format
 msgid "Edit Doc: %s"
 msgstr ""
 
-#: includes/functions.php:1234
+#: includes/functions.php:1216
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:44
 msgid "Upgrade to"
 msgstr ""
 
-#: includes/functions.php:1235
+#: includes/functions.php:1217
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:45
 msgid "to experience even more Powerful features 🎉"
 msgstr ""
 
-#: includes/functions.php:1238
+#: includes/functions.php:1220
 msgid "Role based permission management "
 msgstr ""
 
-#: includes/functions.php:1239
+#: includes/functions.php:1221
 msgid "or viewing, managing, and configuring permission settings."
 msgstr ""
 
-#: includes/functions.php:1242
+#: includes/functions.php:1224
 msgid "Arrange content automatically or manually "
 msgstr ""
 
-#: includes/functions.php:1243
+#: includes/functions.php:1225
 msgid "giving you full control over its presentation."
 msgstr ""
 
-#: includes/functions.php:1246
+#: includes/functions.php:1228
 msgid "Personalize messaging tab with custom titles "
 msgstr ""
 
-#: includes/functions.php:1247
+#: includes/functions.php:1229
 msgid "and messages for seamless communication."
 msgstr ""
 
 #. translators: Full sentence combining: Customize with design widgets, colors, and pre-built options for an appealing interface.
-#: includes/functions.php:1253
+#: includes/functions.php:1235
 #, php-format
 msgid "%1$s %2$s %3$s"
 msgstr ""
 
-#: includes/functions.php:1254
+#: includes/functions.php:1236
 msgid "Customize with"
 msgstr ""
 
-#: includes/functions.php:1255
+#: includes/functions.php:1237
 msgid "design widgets, colors, and pre-built options"
 msgstr ""
 
-#: includes/functions.php:1256
+#: includes/functions.php:1238
 msgid "for an appealing interface."
 msgstr ""
 
-#: includes/functions.php:1260
+#: includes/functions.php:1242
 msgid "Get assisted by A.I. Powered Chatbot "
 msgstr ""
 
-#: includes/functions.php:1261
+#: includes/functions.php:1243
 msgid "24/7 with updated information and support."
 msgstr ""
 
-#: includes/functions.php:1264
+#: includes/functions.php:1246
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:47
 msgid "Get weDocs Pro"
 msgstr ""
 
-#: includes/functions.php:1267
+#: includes/functions.php:1249
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:50
 msgid "10,000+ successful businesses"
 msgstr ""
 
-#: includes/functions.php:1268
+#: includes/functions.php:1250
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:51
 msgid "14 days no questions asked refund policy"
 msgstr ""
 
-#: includes/functions.php:1269
+#: includes/functions.php:1251
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:52
@@ -3731,11 +3757,11 @@ msgstr ""
 msgid "Search FAQ Groups"
 msgstr ""
 
-#: includes/Templates/SingleDocTemplate.php:123
+#: includes/Templates/SingleDocTemplate.php:206
 msgid "Single Documentation"
 msgstr ""
 
-#: includes/Templates/SingleDocTemplate.php:132
+#: includes/Templates/SingleDocTemplate.php:215
 msgid "Template for displaying single documentation articles with sidebar navigation, breadcrumbs, and helpful feedback features."
 msgstr ""
 
@@ -3868,7 +3894,7 @@ msgid "Docs:"
 msgstr ""
 
 #: templates/single-docs.php:108
-#: templates/vendor-single-doc.php:238
+#: templates/vendor-single-doc.php:239
 #: assets/build/block.js:1
 #: assets/build/blocks/QuickSearch/index.js:1
 #: assets/build/index.js:15
@@ -3892,13 +3918,25 @@ msgid "No documentation available."
 msgstr ""
 
 #: assets/build/block.js:1
+#: assets/build/blocks/Contributors/index.js:1
+#: src/blocks/Contributors/edit.js:408
+msgid "weDocs Doc Contributors"
+msgstr ""
+
+#: assets/build/block.js:1
+#: assets/build/blocks/Contributors/index.js:1
+#: src/blocks/Contributors/edit.js:409
+msgid "This block shows the contributors of a doc, so it only appears on doc pages. Add it to a doc or to the single doc template."
+msgstr ""
+
+#: assets/build/block.js:1
 #: assets/build/blocks/AdvanceContributors/index.js:1
 #: assets/build/blocks/Contributors/index.js:1
 #: assets/build/blocks/HelpfulFeedback/index.js:1
 #: assets/build/blocks/PrintButton/index.js:1
 #: assets/build/blocks/Search/index.js:1
 #: src/blocks/AdvanceContributors/edit.js:363
-#: src/blocks/Contributors/edit.js:400
+#: src/blocks/Contributors/edit.js:418
 #: src/blocks/HelpfulFeedback/edit.js:136
 #: src/blocks/PrintButton/edit.js:108
 #: src/blocks/Search/edit.js:107
@@ -3911,7 +3949,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:172
 #: src/blocks/AdvanceContributors/edit.js:365
 #: src/blocks/Contributors/edit-old.js:172
-#: src/blocks/Contributors/edit.js:402
+#: src/blocks/Contributors/edit.js:420
 msgid "Show Title"
 msgstr ""
 
@@ -3921,7 +3959,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:186
 #: src/blocks/AdvanceContributors/edit.js:379
 #: src/blocks/Contributors/edit-old.js:186
-#: src/blocks/Contributors/edit.js:416
+#: src/blocks/Contributors/edit.js:434
 msgid "Contributor Display"
 msgstr ""
 
@@ -3931,7 +3969,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:189
 #: src/blocks/AdvanceContributors/edit.js:382
 #: src/blocks/Contributors/edit-old.js:189
-#: src/blocks/Contributors/edit.js:419
+#: src/blocks/Contributors/edit.js:437
 msgid "Show all contributors"
 msgstr ""
 
@@ -3941,7 +3979,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:190
 #: src/blocks/AdvanceContributors/edit.js:383
 #: src/blocks/Contributors/edit-old.js:190
-#: src/blocks/Contributors/edit.js:420
+#: src/blocks/Contributors/edit.js:438
 msgid "Manually select contributors"
 msgstr ""
 
@@ -3951,7 +3989,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:191
 #: src/blocks/AdvanceContributors/edit.js:384
 #: src/blocks/Contributors/edit-old.js:191
-#: src/blocks/Contributors/edit.js:421
+#: src/blocks/Contributors/edit.js:439
 msgid "Show only main author"
 msgstr ""
 
@@ -3961,7 +3999,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:198
 #: src/blocks/AdvanceContributors/edit.js:391
 #: src/blocks/Contributors/edit-old.js:198
-#: src/blocks/Contributors/edit.js:428
+#: src/blocks/Contributors/edit.js:446
 msgid "Select Contributors"
 msgstr ""
 
@@ -3969,7 +4007,7 @@ msgstr ""
 #: assets/build/blocks/AdvanceContributors/index.js:1
 #: assets/build/blocks/Contributors/index.js:1
 #: src/blocks/AdvanceContributors/edit.js:460
-#: src/blocks/Contributors/edit.js:456
+#: src/blocks/Contributors/edit.js:474
 msgid "Avatar Settings"
 msgstr ""
 
@@ -3979,7 +4017,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:377
 #: src/blocks/AdvanceContributors/edit.js:462
 #: src/blocks/Contributors/edit-old.js:377
-#: src/blocks/Contributors/edit.js:458
+#: src/blocks/Contributors/edit.js:476
 msgid "Show Avatar"
 msgstr ""
 
@@ -3989,7 +4027,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:385
 #: src/blocks/AdvanceContributors/edit.js:470
 #: src/blocks/Contributors/edit-old.js:385
-#: src/blocks/Contributors/edit.js:466
+#: src/blocks/Contributors/edit.js:484
 msgid "Avatar Type"
 msgstr ""
 
@@ -3999,7 +4037,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:388
 #: src/blocks/AdvanceContributors/edit.js:473
 #: src/blocks/Contributors/edit-old.js:388
-#: src/blocks/Contributors/edit.js:469
+#: src/blocks/Contributors/edit.js:487
 msgid "User Avatar"
 msgstr ""
 
@@ -4009,7 +4047,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:389
 #: src/blocks/AdvanceContributors/edit.js:474
 #: src/blocks/Contributors/edit-old.js:389
-#: src/blocks/Contributors/edit.js:470
+#: src/blocks/Contributors/edit.js:488
 msgid "Common Icon"
 msgstr ""
 
@@ -4017,7 +4055,7 @@ msgstr ""
 #: assets/build/blocks/AdvanceContributors/index.js:1
 #: assets/build/blocks/Contributors/index.js:1
 #: src/blocks/AdvanceContributors/edit.js:480
-#: src/blocks/Contributors/edit.js:476
+#: src/blocks/Contributors/edit.js:494
 msgid "Avatar Shape"
 msgstr ""
 
@@ -4028,7 +4066,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:404
 #: src/blocks/AdvanceContributors/edit.js:483
 #: src/blocks/Contributors/edit-old.js:404
-#: src/blocks/Contributors/edit.js:479
+#: src/blocks/Contributors/edit.js:497
 #: src/blocks/SocialShare/edit.js:269
 msgid "Circle"
 msgstr ""
@@ -4038,7 +4076,7 @@ msgstr ""
 #: assets/build/blocks/SocialShare/index.js:1
 #: src/blocks/AdvanceContributors/edit-old.js:405
 #: src/blocks/Contributors/edit-old.js:405
-#: src/blocks/Contributors/edit.js:480
+#: src/blocks/Contributors/edit.js:498
 #: src/blocks/SocialShare/edit.js:267
 msgid "Rounded"
 msgstr ""
@@ -4050,7 +4088,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:406
 #: src/blocks/AdvanceContributors/edit.js:484
 #: src/blocks/Contributors/edit-old.js:406
-#: src/blocks/Contributors/edit.js:481
+#: src/blocks/Contributors/edit.js:499
 #: src/blocks/SocialShare/edit.js:268
 msgid "Square"
 msgstr ""
@@ -4061,7 +4099,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:436
 #: src/blocks/AdvanceContributors/edit.js:490
 #: src/blocks/Contributors/edit-old.js:436
-#: src/blocks/Contributors/edit.js:487
+#: src/blocks/Contributors/edit.js:505
 msgid "Hover Effect"
 msgstr ""
 
@@ -4069,7 +4107,7 @@ msgstr ""
 #: assets/build/blocks/AdvanceContributors/index.js:1
 #: assets/build/blocks/Contributors/index.js:1
 #: src/blocks/AdvanceContributors/edit.js:499
-#: src/blocks/Contributors/edit.js:496
+#: src/blocks/Contributors/edit.js:514
 msgid "Date Settings"
 msgstr ""
 
@@ -4080,7 +4118,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:225
 #: src/blocks/AdvanceContributors/edit.js:501
 #: src/blocks/Contributors/edit-old.js:225
-#: src/blocks/Contributors/edit.js:498
+#: src/blocks/Contributors/edit.js:516
 #: src/blocks/HelpfulModal/edit.js:347
 msgid "Show Last Updated Date"
 msgstr ""
@@ -4091,7 +4129,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:233
 #: src/blocks/AdvanceContributors/edit.js:509
 #: src/blocks/Contributors/edit-old.js:233
-#: src/blocks/Contributors/edit.js:506
+#: src/blocks/Contributors/edit.js:524
 msgid "Date Format"
 msgstr ""
 
@@ -4101,7 +4139,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:236
 #: src/blocks/AdvanceContributors/edit.js:512
 #: src/blocks/Contributors/edit-old.js:236
-#: src/blocks/Contributors/edit.js:509
+#: src/blocks/Contributors/edit.js:527
 msgid "WordPress Default"
 msgstr ""
 
@@ -4111,7 +4149,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:237
 #: src/blocks/AdvanceContributors/edit.js:513
 #: src/blocks/Contributors/edit-old.js:237
-#: src/blocks/Contributors/edit.js:510
+#: src/blocks/Contributors/edit.js:528
 msgid "Custom Format"
 msgstr ""
 
@@ -4121,7 +4159,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:244
 #: src/blocks/AdvanceContributors/edit.js:520
 #: src/blocks/Contributors/edit-old.js:244
-#: src/blocks/Contributors/edit.js:517
+#: src/blocks/Contributors/edit.js:535
 msgid "Custom Date Format"
 msgstr ""
 
@@ -4131,7 +4169,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:247
 #: src/blocks/AdvanceContributors/edit.js:523
 #: src/blocks/Contributors/edit-old.js:247
-#: src/blocks/Contributors/edit.js:520
+#: src/blocks/Contributors/edit.js:538
 msgid "Use PHP date format. E.g., F j, Y for \"January 1, 2023\""
 msgstr ""
 
@@ -4141,7 +4179,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:252
 #: src/blocks/AdvanceContributors/edit.js:528
 #: src/blocks/Contributors/edit-old.js:252
-#: src/blocks/Contributors/edit.js:525
+#: src/blocks/Contributors/edit.js:543
 msgid "Date Prefix Text"
 msgstr ""
 
@@ -4150,7 +4188,7 @@ msgstr ""
 #: assets/build/blocks/HelpfulFeedback/index.js:1
 #: src/blocks/AdvanceContributors/edit-old.js:522
 #: src/blocks/Contributors/edit-old.js:522
-#: src/blocks/Contributors/edit.js:534
+#: src/blocks/Contributors/edit.js:552
 #: src/blocks/HelpfulFeedback/edit.js:193
 msgid "Advanced"
 msgstr ""
@@ -4161,7 +4199,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:524
 #: src/blocks/AdvanceContributors/edit.js:452
 #: src/blocks/Contributors/edit-old.js:524
-#: src/blocks/Contributors/edit.js:536
+#: src/blocks/Contributors/edit.js:554
 msgid "Additional CSS Classes"
 msgstr ""
 
@@ -4172,7 +4210,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:527
 #: src/blocks/AdvanceContributors/edit.js:455
 #: src/blocks/Contributors/edit-old.js:527
-#: src/blocks/Contributors/edit.js:539
+#: src/blocks/Contributors/edit.js:557
 #: src/blocks/HelpfulFeedback/edit.js:198
 msgid "Separate multiple classes with spaces"
 msgstr ""
@@ -4183,7 +4221,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:531
 #: src/blocks/AdvanceContributors/edit.js:445
 #: src/blocks/Contributors/edit-old.js:531
-#: src/blocks/Contributors/edit.js:543
+#: src/blocks/Contributors/edit.js:561
 msgid "Enable Schema Markup"
 msgstr ""
 
@@ -4193,7 +4231,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:534
 #: src/blocks/AdvanceContributors/edit.js:448
 #: src/blocks/Contributors/edit-old.js:534
-#: src/blocks/Contributors/edit.js:546
+#: src/blocks/Contributors/edit.js:564
 msgid "Output structured data for author and dateModified"
 msgstr ""
 
@@ -4203,7 +4241,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:538
 #: src/blocks/AdvanceContributors/edit.js:418
 #: src/blocks/Contributors/edit-old.js:538
-#: src/blocks/Contributors/edit.js:550
+#: src/blocks/Contributors/edit.js:568
 msgid "Avatar Link Behavior"
 msgstr ""
 
@@ -4213,7 +4251,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:541
 #: src/blocks/AdvanceContributors/edit.js:421
 #: src/blocks/Contributors/edit-old.js:541
-#: src/blocks/Contributors/edit.js:553
+#: src/blocks/Contributors/edit.js:571
 msgid "Link to user profile"
 msgstr ""
 
@@ -4223,7 +4261,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:542
 #: src/blocks/AdvanceContributors/edit.js:422
 #: src/blocks/Contributors/edit-old.js:542
-#: src/blocks/Contributors/edit.js:554
+#: src/blocks/Contributors/edit.js:572
 msgid "No link"
 msgstr ""
 
@@ -4233,7 +4271,7 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:543
 #: src/blocks/AdvanceContributors/edit.js:423
 #: src/blocks/Contributors/edit-old.js:543
-#: src/blocks/Contributors/edit.js:555
+#: src/blocks/Contributors/edit.js:573
 msgid "Custom link"
 msgstr ""
 
@@ -4243,14 +4281,14 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:550
 #: src/blocks/AdvanceContributors/edit.js:430
 #: src/blocks/Contributors/edit-old.js:550
-#: src/blocks/Contributors/edit.js:562
+#: src/blocks/Contributors/edit.js:580
 msgid "Custom Link URL"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
 #: assets/build/blocks/HelpfulFeedback/index.js:1
-#: src/blocks/Contributors/edit.js:573
+#: src/blocks/Contributors/edit.js:591
 #: src/blocks/HelpfulFeedback/edit.js:222
 msgid "Container Spacing"
 msgstr ""
@@ -4259,7 +4297,7 @@ msgstr ""
 #: assets/build/blocks/Contributors/index.js:1
 #: assets/build/blocks/HelpfulFeedback/index.js:1
 #: assets/build/blocks/HelpfulModal/index.js:1
-#: src/blocks/Contributors/edit.js:581
+#: src/blocks/Contributors/edit.js:599
 #: src/blocks/HelpfulFeedback/edit.js:230
 #: src/blocks/HelpfulModal/edit.js:637
 #: src/blocks/HelpfulModal/edit.js:641
@@ -4268,14 +4306,14 @@ msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:593
+#: src/blocks/Contributors/edit.js:611
 msgid "Container Background"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
 #: assets/build/blocks/HelpfulFeedback/index.js:1
-#: src/blocks/Contributors/edit.js:606
+#: src/blocks/Contributors/edit.js:624
 #: src/blocks/HelpfulFeedback/edit.js:242
 msgid "Title Colors"
 msgstr ""
@@ -4283,34 +4321,34 @@ msgstr ""
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
 #: assets/build/blocks/HelpfulFeedback/index.js:1
-#: src/blocks/Contributors/edit.js:611
+#: src/blocks/Contributors/edit.js:629
 #: src/blocks/HelpfulFeedback/edit.js:247
 msgid "Title Color"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:616
+#: src/blocks/Contributors/edit.js:634
 msgid "Title Hover Color"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
 #: assets/build/blocks/HelpfulFeedback/index.js:1
-#: src/blocks/Contributors/edit.js:622
+#: src/blocks/Contributors/edit.js:640
 #: src/blocks/HelpfulFeedback/edit.js:278
 msgid "Title Spacing"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:635
+#: src/blocks/Contributors/edit.js:653
 msgid "Avatar Spacing"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:643
+#: src/blocks/Contributors/edit.js:661
 msgid "Avatar Border"
 msgstr ""
 
@@ -4318,31 +4356,31 @@ msgstr ""
 #: assets/build/blocks/Contributors/index.js:1
 #: src/blocks/AdvanceContributors/edit-old.js:464
 #: src/blocks/Contributors/edit-old.js:464
-#: src/blocks/Contributors/edit.js:656
+#: src/blocks/Contributors/edit.js:674
 msgid "Name Colors"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:661
+#: src/blocks/Contributors/edit.js:679
 msgid "Name Color"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:666
+#: src/blocks/Contributors/edit.js:684
 msgid "Name Hover Color"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:672
+#: src/blocks/Contributors/edit.js:690
 msgid "Name Spacing"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:683
+#: src/blocks/Contributors/edit.js:701
 msgid "Date Colors"
 msgstr ""
 
@@ -4350,13 +4388,13 @@ msgstr ""
 #: assets/build/blocks/Contributors/index.js:1
 #: src/blocks/AdvanceContributors/edit-old.js:502
 #: src/blocks/Contributors/edit-old.js:502
-#: src/blocks/Contributors/edit.js:688
+#: src/blocks/Contributors/edit.js:706
 msgid "Date Color"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:694
+#: src/blocks/Contributors/edit.js:712
 msgid "Date Spacing"
 msgstr ""
 
@@ -4367,9 +4405,9 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit.js:241
 #: src/blocks/AdvanceContributors/edit.js:253
 #: src/blocks/Contributors/edit-old.js:78
-#: src/blocks/Contributors/edit.js:184
-#: src/blocks/Contributors/edit.js:196
-#: src/blocks/Contributors/edit.js:383
+#: src/blocks/Contributors/edit.js:189
+#: src/blocks/Contributors/edit.js:201
+#: src/blocks/Contributors/edit.js:388
 msgid "Doc Contributors"
 msgstr ""
 
@@ -4377,7 +4415,7 @@ msgstr ""
 #: assets/build/blocks/AdvanceContributors/index.js:1
 #: assets/build/blocks/Contributors/index.js:1
 #: src/blocks/AdvanceContributors/edit.js:244
-#: src/blocks/Contributors/edit.js:187
+#: src/blocks/Contributors/edit.js:192
 msgid "Loading contributors..."
 msgstr ""
 
@@ -4387,25 +4425,25 @@ msgstr ""
 #: src/blocks/AdvanceContributors/edit-old.js:79
 #: src/blocks/AdvanceContributors/edit.js:254
 #: src/blocks/Contributors/edit-old.js:79
-#: src/blocks/Contributors/edit.js:197
+#: src/blocks/Contributors/edit.js:202
 msgid "Select contributors from the settings panel."
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:341
+#: src/blocks/Contributors/edit.js:346
 msgid "Doc Contributors - PRO Feature"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:349
+#: src/blocks/Contributors/edit.js:354
 msgid "This is a PRO Feature"
 msgstr ""
 
 #: assets/build/block.js:1
 #: assets/build/blocks/Contributors/index.js:1
-#: src/blocks/Contributors/edit.js:352
+#: src/blocks/Contributors/edit.js:357
 msgid "The Contributors block requires weDocs Pro to be active."
 msgstr ""
 
@@ -4416,8 +4454,8 @@ msgstr ""
 #: assets/build/blocks/ReadingProgress/index.js:1
 #: assets/build/blocks/SocialShare/index.js:1
 #: assets/build/blocks/TableOfContents/index.js:1
-#: src/blocks/Contributors/edit.js:369
-#: src/blocks/Contributors/edit.js:389
+#: src/blocks/Contributors/edit.js:374
+#: src/blocks/Contributors/edit.js:394
 #: src/blocks/DocActions/edit.js:69
 #: src/blocks/DocActions/edit.js:86
 #: src/blocks/FontSizeSwitcher/edit.js:62
@@ -4438,7 +4476,7 @@ msgstr ""
 #: assets/build/blocks/ReadingProgress/index.js:1
 #: assets/build/blocks/SocialShare/index.js:1
 #: assets/build/blocks/TableOfContents/index.js:1
-#: src/blocks/Contributors/edit.js:386
+#: src/blocks/Contributors/edit.js:391
 #: src/blocks/DocActions/edit.js:66
 #: src/blocks/DocActions/edit.js:83
 #: src/blocks/FontSizeSwitcher/edit.js:59
@@ -6370,7 +6408,7 @@ msgstr ""
 #: src/blocks/components/TypographyControl.js:58
 #: src/blocks/TableOfContents/ColorsControls.js:242
 #: src/components/ProPreviews/AssistantWidgetPanels/PreferencePanel/ColorPaletteSettings.js:7
-#: src/components/Settings/ShortcodeSettings.js:265
+#: src/components/Settings/ShortcodeSettings.js:273
 msgid "Default"
 msgstr ""
 
@@ -6647,7 +6685,12 @@ msgid "Display"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterPreview.js:24
+#: src/editor/AiDocWriterPreview.js:9
+msgid "The AI reached its length limit, so this text stops before the end. Generate again or shorten the instructions."
+msgstr ""
+
+#: assets/build/editor.js:1
+#: src/editor/AiDocWriterPreview.js:32
 msgid "The content above is formatted with HTML tags. When inserted, it will be properly formatted in your document."
 msgstr ""
 
@@ -6658,7 +6701,7 @@ msgstr ""
 #: assets/build/index.js:15
 #: assets/build/shared.js:1
 #: src/components/AddArticleModal.js:205
-#: src/components/AddDocModal.js:242
+#: src/components/AddDocModal.js:248
 #: src/components/AddSectionModal.js:165
 #: src/components/ConfirmationModal.js:140
 #: src/components/DocListing/QuickEditModal.js:254
@@ -6668,8 +6711,8 @@ msgstr ""
 #: src/components/PermissionSettingsDemo/index.js:31
 #: src/components/RestrictionModal.js:131
 #: src/components/shared/ConfirmDialog.js:76
-#: src/editor/AiDocWriterModal.js:523
-#: src/editor/AiDocWriterPreview.js:35
+#: src/editor/AiDocWriterModal.js:539
+#: src/editor/AiDocWriterPreview.js:43
 #: src/faq/components/AddFaqForm.js:144
 #: src/faq/components/AddFaqGroupModal.js:295
 #: src/faq/components/FaqItem.js:263
@@ -6677,12 +6720,12 @@ msgid "Cancel"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterPreview.js:41
+#: src/editor/AiDocWriterPreview.js:49
 msgid "Reject & Try Again"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterPreview.js:47
+#: src/editor/AiDocWriterPreview.js:55
 msgid "Accept & Insert"
 msgstr ""
 
@@ -6713,158 +6756,141 @@ msgstr ""
 
 #: assets/build/editor.js:1
 #: src/utils/aiService.js:186
-#: src/utils/aiService.js:316
-#: src/utils/aiService.js:332
-#: src/utils/aiService.js:339
+#: src/utils/aiService.js:285
+#: src/utils/aiService.js:301
+#: src/utils/aiService.js:308
 msgid "You are a helpful documentation assistant."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/utils/aiService.js:203
+#: src/utils/aiService.js:206
 msgid "AI content generation failed. Please try again."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/utils/aiService.js:215
+#: src/utils/aiService.js:210
 msgid "A server error occurred. Please try again or contact support if the problem persists."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/utils/aiService.js:220
-#: src/utils/aiService.js:230
-msgid "A server error occurred. Please try again."
-msgstr ""
-
-#: assets/build/editor.js:1
-#: src/utils/aiService.js:222
-msgid "You do not have permission to perform this action."
-msgstr ""
-
-#: assets/build/editor.js:1
-#: src/utils/aiService.js:224
-#: src/utils/aiService.js:232
-msgid "An error occurred. Please try again."
-msgstr ""
-
-#: assets/build/editor.js:1
-#: src/utils/aiService.js:270
+#: src/utils/aiService.js:239
 msgid "Failed to list Google models"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/utils/aiService.js:387
+#: src/utils/aiService.js:356
 msgid "API request failed"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/utils/aiService.js:500
+#: src/utils/aiService.js:469
 msgid "Default provider is required"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/utils/aiService.js:504
+#: src/utils/aiService.js:473
 msgid "Invalid default provider"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/utils/aiService.js:510
+#: src/utils/aiService.js:479
 msgid "Invalid provider"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:105
+#: src/editor/AiDocWriterModal.js:106
 msgid "Generate documentation using HTML heading tags for the title. Include details on {Documentation Keywords} and wrap all content in <p> tags. Highlight headings and keywords with <span class='highlight'>."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:111
+#: src/editor/AiDocWriterModal.js:112
 msgid "Generate documentation using HTML heading tags for '{title}'. Include relevant details on {keywords} in the documentation. Wrap all content in <p> tags. Highlight headings and keywords with <span class='highlight'>."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:435
+#: src/editor/AiDocWriterModal.js:451
 #: src/editor/AiDocWriterPanel.js:32
 #: src/editor/AiDocWriterPanel.js:34
 msgid "weDocs AI Doc Writer"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:416
+#: src/editor/AiDocWriterModal.js:432
 msgid "Failed to insert content. Please try again."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:446
+#: src/editor/AiDocWriterModal.js:462
 msgid "Documentation Title"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:449
+#: src/editor/AiDocWriterModal.js:465
 msgid "Enter your documentation title here..."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:450
+#: src/editor/AiDocWriterModal.js:466
 msgid "The title will be used to generate relevant content."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:456
+#: src/editor/AiDocWriterModal.js:472
 msgid "Keywords"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:459
+#: src/editor/AiDocWriterModal.js:475
 msgid "Add keywords to guide AI (comma-separated)..."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:460
+#: src/editor/AiDocWriterModal.js:476
 msgid "Enter relevant keywords separated by commas."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:466
+#: src/editor/AiDocWriterModal.js:482
 msgid "AI Instructions"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:470
+#: src/editor/AiDocWriterModal.js:486
 msgid "AI instructions will be auto-generated from title and keywords..."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:471
+#: src/editor/AiDocWriterModal.js:487
 msgid "Instructions are automatically generated from your title and keywords. You can edit them manually if needed."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:497
+#: src/editor/AiDocWriterModal.js:513
 msgid "Use existing post content"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:500
+#: src/editor/AiDocWriterModal.js:516
 msgid "When enabled, the AI will consider your existing post content to maintain consistency and avoid duplication."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:505
+#: src/editor/AiDocWriterModal.js:521
 msgid "Overwrite your existing Doc"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:508
+#: src/editor/AiDocWriterModal.js:524
 msgid "When enabled, AI content will replace the entire document. When disabled, content will be inserted at the end of the current contents."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:232
+#: src/editor/AiDocWriterModal.js:233
 msgid "AI service is not configured. Please set up your AI provider settings in weDocs > Settings > AI Control Settings."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:237
+#: src/editor/AiDocWriterModal.js:238
 msgid ""
 "You are an expert documentation writer capable of producing professional content across various documentation types — including technical docs, user guides, knowledge bases, policy documents, onboarding guides, changelogs, FAQs, marketing content, and general informational articles.\n"
 "\n"
@@ -6896,7 +6922,7 @@ msgid ""
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:245
+#: src/editor/AiDocWriterModal.js:246
 msgid ""
 "EXISTING DOCUMENT CONTEXT:\n"
 "{content}\n"
@@ -6905,62 +6931,62 @@ msgid ""
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:252
+#: src/editor/AiDocWriterModal.js:253
 msgid "EXISTING CONTENT CONTEXT: The existing document content is provided above. Use it as reference context to understand what has already been documented, the writing style, tone, terminology, and structure in use. Match the content type and style of the existing document — whether it is technical, informational, policy-based, or any other format. Follow the user's instructions to determine what action to take — whether that is rewriting, adding, updating, correcting, or expanding the content. If screenshots are attached, use them to understand the current context and apply that visual information according to the user's instructions. Do not make assumptions about what to add, remove, or change beyond what the user has instructed."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:278
+#: src/editor/AiDocWriterModal.js:279
 msgid "AI service returned empty content"
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:166
+#: src/editor/AiDocWriterModal.js:167
 msgid "Generated content is empty."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:175
+#: src/editor/AiDocWriterModal.js:176
 msgid "Generated content should contain at least paragraphs or headings."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:189
+#: src/editor/AiDocWriterModal.js:190
 msgid "Generated content contains potentially unsafe HTML elements."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:197
+#: src/editor/AiDocWriterModal.js:198
 msgid "Generated content is too short. Please try again with more specific keywords."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:202
+#: src/editor/AiDocWriterModal.js:203
 msgid "Generated content is too long. Please try again with more focused keywords."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:295
+#: src/editor/AiDocWriterModal.js:297
 msgid "Failed to generate content. Please try again."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:219
+#: src/editor/AiDocWriterModal.js:220
 msgid "Please enter keywords to guide the AI."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:214
+#: src/editor/AiDocWriterModal.js:215
 msgid "Please enter a documentation title."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:533
+#: src/editor/AiDocWriterModal.js:549
 msgid "Generating..."
 msgstr ""
 
 #: assets/build/editor.js:1
-#: src/editor/AiDocWriterModal.js:536
+#: src/editor/AiDocWriterModal.js:552
 msgid "Generate Content"
 msgstr ""
 
@@ -7052,12 +7078,12 @@ msgstr ""
 #: assets/build/index.js:2
 #: assets/build/index.js:3
 #: src/components/AddArticleModal.js:81
-#: src/components/AddDocModal.js:88
+#: src/components/AddDocModal.js:92
 #: src/components/AddSectionModal.js:55
 #: src/components/ConfirmationModal.js:24
 #: src/components/DocListing/QuickEditModal.js:97
 #: src/components/RestrictionModal.js:36
-#: src/components/Settings/index.js:56
+#: src/components/Settings/index.js:70
 #: src/faq/utils/toast.js:51
 msgid "Error"
 msgstr ""
@@ -7140,7 +7166,7 @@ msgstr ""
 
 #: assets/build/faq.js:1
 #: assets/build/index.js:3
-#: src/components/Settings/SaveButton.js:11
+#: src/components/Settings/SaveButton.js:13
 #: src/faq/components/AddFaqGroupModal.js:303
 #: src/faq/components/FaqItem.js:271
 msgid "Saving..."
@@ -7310,8 +7336,8 @@ msgstr ""
 
 #: assets/build/faq.js:1
 #: assets/build/index.js:3
-#: src/components/DocListing/DocSections.js:176
-#: src/components/DocListing/SectionArticles.js:192
+#: src/components/DocListing/DocSections.js:177
+#: src/components/DocListing/SectionArticles.js:193
 #: src/faq/components/AddFaqForm.js:153
 msgid "Create"
 msgstr ""
@@ -7385,8 +7411,8 @@ msgstr ""
 #: assets/build/faq.js:1
 #: assets/build/index.js:2
 #: assets/build/index.js:3
-#: src/components/DocActions.js:161
-#: src/components/DocListing/DocSections.js:241
+#: src/components/DocActions.js:162
+#: src/components/DocListing/DocSections.js:242
 #: src/faq/components/FaqGroupRow.js:581
 #: src/faq/components/FaqItem.js:310
 msgid "Delete"
@@ -7660,7 +7686,7 @@ msgstr ""
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/ChangelogSettings.js:16
 #: src/components/ProPreviews/ChangelogSettings.js:17
-#: src/components/Settings/ShortcodeSettings.js:157
+#: src/components/Settings/ShortcodeSettings.js:165
 msgid "Free"
 msgstr ""
 
@@ -7714,7 +7740,7 @@ msgstr ""
 #: assets/build/upsell.js:2
 #: src/components/ProPreviews/ChangelogSettings.js:121
 #: src/components/ProPreviews/index.js:26
-#: src/components/Settings/ShortcodeSettings.js:116
+#: src/components/Settings/ShortcodeSettings.js:124
 msgid "Changelog"
 msgstr ""
 
@@ -7745,8 +7771,29 @@ msgid "Categories"
 msgstr ""
 
 #: assets/build/index.js:1
+#: assets/build/index.js:2
+#: assets/build/index.js:3
+#: src/components/AddArticleModal.js:215
+#: src/components/AddDocModal.js:258
+#: src/components/AddSectionModal.js:175
+#: src/components/DocListing/QuickEditModal.js:264
+#: src/utils/helper.js:32
+msgid "Draft"
+msgstr ""
+
+#: assets/build/index.js:1
+#: src/utils/helper.js:33
+msgid "Pending"
+msgstr ""
+
+#: assets/build/index.js:1
+#: src/utils/helper.js:34
+msgid "Scheduled"
+msgstr ""
+
+#: assets/build/index.js:1
 #: src/components/ProPreviews/AssistantWidgetPanels/AssistantSwitcher.js:73
-#: src/components/Switcher.js:70
+#: src/components/Switcher.js:84
 msgid "Enable"
 msgstr ""
 
@@ -7754,7 +7801,7 @@ msgstr ""
 #: assets/build/index.js:3
 #: src/components/ProPreviews/AiImageAnalysisPreview.js:74
 #: src/components/ProPreviews/AssistantWidgetPanels/AssistantSwitcher.js:73
-#: src/components/Switcher.js:70
+#: src/components/Switcher.js:84
 msgid "Disable"
 msgstr ""
 
@@ -8721,34 +8768,20 @@ msgstr ""
 #: src/components/Dashboard/index.js:273
 #: src/components/Dashboard/index.js:274
 #: src/components/DocActions.js:118
-#: src/components/DocListing/ArticleChildrens.js:147
-#: src/components/DocListing/DocSections.js:189
-#: src/components/DocListing/ListingHeader.js:44
-#: src/components/DocListing/SectionArticles.js:244
+#: src/components/DocListing/ArticleChildrens.js:148
+#: src/components/DocListing/DocSections.js:190
+#: src/components/DocListing/ListingHeader.js:45
+#: src/components/DocListing/SectionArticles.js:245
 msgid "Edit"
 msgstr ""
 
 #: assets/build/index.js:2
 #: assets/build/index.js:3
-#: src/components/DocListing/ArticleChildrens.js:169
-#: src/components/DocListing/DocSections.js:215
-#: src/components/DocListing/ListingHeader.js:68
-#: src/components/DocListing/SectionArticles.js:266
+#: src/components/DocListing/ArticleChildrens.js:170
+#: src/components/DocListing/DocSections.js:216
+#: src/components/DocListing/ListingHeader.js:69
+#: src/components/DocListing/SectionArticles.js:267
 msgid "View on Web"
-msgstr ""
-
-#: assets/build/index.js:2
-#: assets/build/index.js:3
-#: src/components/AddArticleModal.js:215
-#: src/components/AddDocModal.js:252
-#: src/components/AddSectionModal.js:175
-#: src/components/DocListing/ArticleChildrens.js:82
-#: src/components/DocListing/DocSections.js:165
-#: src/components/DocListing/ListingHeader.js:87
-#: src/components/DocListing/QuickEditModal.js:264
-#: src/components/DocListing/SectionArticles.js:181
-#: src/components/Documentations/ParentDocs.js:124
-msgid "Draft"
 msgstr ""
 
 #: assets/build/index.js:2
@@ -8758,7 +8791,7 @@ msgstr ""
 
 #: assets/build/index.js:2
 #: src/components/RestrictionModal.js:120
-msgid "Deleting it means it will be permanently lost, and you won't be able to retrieve it again."
+msgid "It moves to the Trash together with everything under it. You can restore it from the Trash."
 msgstr ""
 
 #: assets/build/index.js:2
@@ -8861,8 +8894,8 @@ msgstr ""
 #: assets/build/index.js:2
 #: assets/build/index.js:3
 #: src/components/DocActions.js:107
-#: src/components/DocListing/ArticleChildrens.js:126
-#: src/components/DocListing/SectionArticles.js:223
+#: src/components/DocListing/ArticleChildrens.js:127
+#: src/components/DocListing/SectionArticles.js:224
 msgid "Quick Edit"
 msgstr ""
 
@@ -8885,27 +8918,27 @@ msgid "Marked as vendor doc"
 msgstr ""
 
 #: assets/build/index.js:2
-#: src/components/DocActions.js:136
+#: src/components/DocActions.js:137
 msgid "Unmark as vendor doc"
 msgstr ""
 
 #: assets/build/index.js:2
-#: src/components/DocActions.js:136
+#: src/components/DocActions.js:137
 msgid "Mark as vendor doc"
 msgstr ""
 
 #: assets/build/index.js:2
-#: src/components/DocActions.js:144
+#: src/components/DocActions.js:145
 msgid "Publish Now"
 msgstr ""
 
 #: assets/build/index.js:2
-#: src/components/DocActions.js:144
+#: src/components/DocActions.js:145
 msgid "Switch to Draft"
 msgstr ""
 
 #: assets/build/index.js:2
-#: src/components/DocListing/ArticleChildrens.js:92
+#: src/components/DocListing/ArticleChildrens.js:93
 msgid "Create Nested Article (Pro)"
 msgstr ""
 
@@ -8932,7 +8965,7 @@ msgstr ""
 #: assets/build/index.js:2
 #: assets/build/index.js:3
 #: src/components/AddArticleModal.js:215
-#: src/components/AddDocModal.js:252
+#: src/components/AddDocModal.js:258
 #: src/components/AddSectionModal.js:175
 msgid "Publish"
 msgstr ""
@@ -8940,7 +8973,7 @@ msgstr ""
 #: assets/build/index.js:2
 #: assets/build/index.js:3
 #: src/components/AddArticleModal.js:216
-#: src/components/AddDocModal.js:253
+#: src/components/AddDocModal.js:259
 #: src/components/AddSectionModal.js:176
 msgid "ing..."
 msgstr ""
@@ -8948,7 +8981,7 @@ msgstr ""
 #: assets/build/index.js:2
 #: assets/build/index.js:3
 #: src/components/AddArticleModal.js:228
-#: src/components/AddDocModal.js:265
+#: src/components/AddDocModal.js:271
 #: src/components/AddSectionModal.js:188
 msgid "Create and Draft"
 msgstr ""
@@ -8956,14 +8989,14 @@ msgstr ""
 #: assets/build/index.js:2
 #: assets/build/index.js:3
 #: src/components/AddArticleModal.js:231
-#: src/components/AddDocModal.js:268
+#: src/components/AddDocModal.js:274
 #: src/components/AddSectionModal.js:191
 msgid "Create and Publish"
 msgstr ""
 
 #. translators: %d: number of sub-articles
 #: assets/build/index.js:3
-#: src/components/DocListing/SectionArticles.js:171
+#: src/components/DocListing/SectionArticles.js:172
 #, js-format
 msgid "%d sub-article"
 msgid_plural "%d sub-articles"
@@ -8971,7 +9004,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: assets/build/index.js:3
-#: src/components/DocListing/DocSections.js:316
+#: src/components/DocListing/DocSections.js:317
 #: src/components/DocListing/ListingButtons.js:32
 #: src/components/Documentations/AddChildrens.js:27
 msgid "Add article"
@@ -9073,7 +9106,7 @@ msgstr ""
 #: assets/build/index.js:15
 #: src/components/DocListing/index.js:159
 #: src/components/Documentations/index.js:139
-#: src/components/Settings/index.js:135
+#: src/components/Settings/index.js:149
 msgid "weDocs database has been updated successfully"
 msgstr ""
 
@@ -9081,7 +9114,7 @@ msgstr ""
 #: assets/build/index.js:15
 #: src/components/DocListing/index.js:160
 #: src/components/Documentations/index.js:140
-#: src/components/Settings/index.js:136
+#: src/components/Settings/index.js:150
 msgid "Database Updated!"
 msgstr ""
 
@@ -9097,12 +9130,12 @@ msgstr ""
 
 #: assets/build/index.js:3
 #: src/components/Settings/Menu.js:46
-#: src/components/Settings/ShortcodeSettings.js:307
+#: src/components/Settings/ShortcodeSettings.js:315
 msgid "Shortcodes"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/SaveButton.js:11
+#: src/components/Settings/SaveButton.js:13
 msgid "Save Settings"
 msgstr ""
 
@@ -9326,119 +9359,119 @@ msgid "No providers available"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:408
+#: src/components/Settings/AiSettings.js:417
 msgid "Loading models…"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:464
+#: src/components/Settings/AiSettings.js:473
 msgid "No models available"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:479
+#: src/components/Settings/AiSettings.js:488
 msgid "AI Control Settings"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:493
+#: src/components/Settings/AiSettings.js:502
 msgid "Default AI Provider"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:497
+#: src/components/Settings/AiSettings.js:506
 msgid "This provider will be used as the default for all AI features unless overridden"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:533
+#: src/components/Settings/AiSettings.js:542
 msgid "This provider will be used as the default for all AI features unless overridden."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:547
+#: src/components/Settings/AiSettings.js:556
 msgid "API Key"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:551
+#: src/components/Settings/AiSettings.js:560
 msgid "Enter your API key for the selected AI provider"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:578
+#: src/components/Settings/AiSettings.js:587
 msgid "Enter your API key"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:589
+#: src/components/Settings/AiSettings.js:598
 msgid "Current:"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:604
+#: src/components/Settings/AiSettings.js:613
 msgid "AI Model"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:608
+#: src/components/Settings/AiSettings.js:617
 msgid "Select the model for this AI provider"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:641
+#: src/components/Settings/AiSettings.js:650
 msgid "Refresh model list"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:656
+#: src/components/Settings/AiSettings.js:665
 msgid "Fetching available models…"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:657
+#: src/components/Settings/AiSettings.js:666
 msgid "Select the model for this provider"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:693
+#: src/components/Settings/AiSettings.js:702
 msgid "Maximum Image Size"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:697
+#: src/components/Settings/AiSettings.js:706
 msgid "Maximum file size for AI image analysis uploads"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/AiSettings.js:749
+#: src/components/Settings/AiSettings.js:758
 msgid "Set the maximum file size for image uploads. Minimum: 100KB, Maximum: 5MB (5120KB). Default: 1MB (1024KB)."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:215
-#: src/components/Settings/ShortcodeSettings.js:216
+#: src/components/Settings/ShortcodeSettings.js:223
+#: src/components/Settings/ShortcodeSettings.js:224
 msgid "Copied"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:215
-#: src/components/Settings/ShortcodeSettings.js:216
+#: src/components/Settings/ShortcodeSettings.js:223
+#: src/components/Settings/ShortcodeSettings.js:224
 msgid "Copy shortcode"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:257
+#: src/components/Settings/ShortcodeSettings.js:265
 msgid "Attributes"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:264
+#: src/components/Settings/ShortcodeSettings.js:272
 msgid "Attribute"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:277
+#: src/components/Settings/ShortcodeSettings.js:285
 msgid "empty"
 msgstr ""
 
@@ -9483,102 +9516,107 @@ msgid "Docs per page. Leave empty to show every doc on one page."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:70
+#: src/components/Settings/ShortcodeSettings.js:68
+msgid "Open doc, section and article links in a new tab. Set to no to keep readers in the same tab."
+msgstr ""
+
+#: assets/build/index.js:3
+#: src/components/Settings/ShortcodeSettings.js:78
 msgid "FAQ Section"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:71
+#: src/components/Settings/ShortcodeSettings.js:79
 msgid "Renders your FAQ groups as an accordion. Inactive groups and groups with no FAQs are skipped."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:80
+#: src/components/Settings/ShortcodeSettings.js:88
 msgid "Comma separated FAQ group slugs to show. Leave empty for all groups."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:88
+#: src/components/Settings/ShortcodeSettings.js:96
 msgid "FAQs to show per group. Use -1 for no limit."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:96
+#: src/components/Settings/ShortcodeSettings.js:104
 msgid "What to sort the FAQs by, for example menu_order, title or date."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:104
+#: src/components/Settings/ShortcodeSettings.js:112
 msgid "Sort direction, ASC or DESC."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:117
+#: src/components/Settings/ShortcodeSettings.js:125
 msgid "Embeds your changelog timeline on any page."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:126
+#: src/components/Settings/ShortcodeSettings.js:134
 msgid "Channel slug to show. Leave empty to show every channel."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:134
+#: src/components/Settings/ShortcodeSettings.js:142
 msgid "Show the channel switcher above the timeline."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/ShortcodeSettings.js:314
+#: src/components/Settings/ShortcodeSettings.js:322
 msgid "Paste any of these into a page or post. Every attribute is optional, so the shortcode on its own works too."
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/index.js:45
+#: src/components/Settings/index.js:58
 msgid "Settings Data Saved!"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/Settings/index.js:46
+#: src/components/Settings/index.js:59
 msgid "Settings data has been saved successfully"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/AddDocModal.js:22
+#: src/components/AddDocModal.js:26
 msgid "Regular Doc"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/AddDocModal.js:23
+#: src/components/AddDocModal.js:27
 msgid "Dokan vendor doc"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/AddDocModal.js:154
+#: src/components/AddDocModal.js:158
 msgid "Enter your doc title"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/AddDocModal.js:157
+#: src/components/AddDocModal.js:161
 msgid "Start writing your doc from scratch"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/AddDocModal.js:164
+#: src/components/AddDocModal.js:168
 msgid "Type a title for your document"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/AddDocModal.js:192
+#: src/components/AddDocModal.js:197
 msgid "Visibility"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/AddDocModal.js:67
+#: src/components/AddDocModal.js:71
 msgid "New doc added!"
 msgstr ""
 
 #: assets/build/index.js:3
-#: src/components/AddDocModal.js:68
+#: src/components/AddDocModal.js:72
 msgid "New doc has been added successfully"
 msgstr ""
 

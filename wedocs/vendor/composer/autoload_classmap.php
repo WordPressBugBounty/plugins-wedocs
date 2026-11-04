@@ -25,6 +25,8 @@ return array(
     'WeDevs\\WeDocs\\Appsero\\License' => $baseDir . '/includes/Appsero/License.php',
     'WeDevs\\WeDocs\\Assets' => $baseDir . '/includes/Assets.php',
     'WeDevs\\WeDocs\\Capability' => $baseDir . '/includes/Capability.php',
+    'WeDevs\\WeDocs\\DocTrash' => $baseDir . '/includes/DocTrash.php',
+    'WeDevs\\WeDocs\\DocVisibility' => $baseDir . '/includes/DocVisibility.php',
     'WeDevs\\WeDocs\\Dokan\\VendorDashboard' => $baseDir . '/includes/Dokan/VendorDashboard.php',
     'WeDevs\\WeDocs\\Elementor' => $baseDir . '/includes/Elementor.php',
     'WeDevs\\WeDocs\\Elementor\\Widgets\\DocNavigation' => $baseDir . '/includes/Elementor/Widgets/DocNavigation.php',
