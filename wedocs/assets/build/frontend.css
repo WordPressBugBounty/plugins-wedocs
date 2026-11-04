@@ -1391,6 +1391,9 @@ footer.entry-footer.wedocs-entry-footer.on .help-content .help-button #wedocs-st
   .wedocs-shortcode-wrap ul.wedocs-docs-list .wedocs-docs-single .inside span {
     font-size: 14px;
   }
+  .wedocs-shortcode-wrap .wedocs-search-input {
+    width: 100%;
+  }
   .wedocs-shortcode-wrap .wedocs-search-input .search-field {
     height: 36px;
     font-size: 11px;
