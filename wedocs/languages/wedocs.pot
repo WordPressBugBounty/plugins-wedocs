@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-08T09:47:31+00:00\n"
-"Project-Id-Version: weDocs 2.6.4\n"
+"POT-Creation-Date: 2026-12-15T06:04:12+00:00\n"
+"Project-Id-Version: weDocs 2.6.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wedocs-plugin\n"
 "X-Domain: wedocs\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -236,8 +236,8 @@ msgstr ""
 msgid "Article"
 msgstr ""
 
-#: assets/build/blocks/Sidebar/render.php:397
-#: src/blocks/Sidebar/render.php:397
+#: assets/build/blocks/Sidebar/render.php:374
+#: src/blocks/Sidebar/render.php:374
 #: assets/build/block.js:1
 #: assets/build/blocks/Sidebar/index.js:1
 #: src/blocks/Sidebar/components/SidebarContainer.js:21
@@ -3209,8 +3209,8 @@ msgid "weDocs - Table of Contents"
 msgstr ""
 
 #: includes/Elementor/Widgets/TableOfContents.php:83
-#: includes/Elementor/Widgets/TableOfContents.php:507
-#: includes/Elementor/Widgets/TableOfContents.php:934
+#: includes/Elementor/Widgets/TableOfContents.php:532
+#: includes/Elementor/Widgets/TableOfContents.php:962
 msgid "On This Page"
 msgstr ""
 
@@ -3287,15 +3287,15 @@ msgstr ""
 msgid "Link Hover Color"
 msgstr ""
 
-#: includes/Elementor/Widgets/TableOfContents.php:625
+#: includes/Elementor/Widgets/TableOfContents.php:650
 msgid "No headings found in the content."
 msgstr ""
 
-#: includes/Elementor/Widgets/TableOfContents.php:633
+#: includes/Elementor/Widgets/TableOfContents.php:658
 msgid "Preview: This widget extracts headings from your content. Add H2, H3 headings to see them here."
 msgstr ""
 
-#: includes/Elementor/Widgets/TableOfContents.php:999
+#: includes/Elementor/Widgets/TableOfContents.php:1027
 msgid "Preview: This widget will show headings from your page content."
 msgstr ""
 
