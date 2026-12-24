@@ -8,15 +8,15 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-15T06:04:12+00:00\n"
-"Project-Id-Version: weDocs 2.6.5\n"
+"POT-Creation-Date: 2026-12-24T09:26:49+00:00\n"
+"Project-Id-Version: weDocs 2.6.6\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wedocs-plugin\n"
 "X-Domain: wedocs\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
 #: wedocs.php:3
-#: wedocs.php:270
+#: wedocs.php:274
 #: includes/Admin/Menu.php:47
 #: includes/Admin/Menu.php:48
 #: includes/Elementor.php:36
@@ -47,7 +47,7 @@ msgstr ""
 #: includes/Elementor/Widgets/DocsBreadcrumb.php:75
 #: includes/Elementor/Widgets/DocsBreadcrumb.php:330
 #: includes/Elementor/Widgets/DocsBreadcrumb.php:549
-#: includes/functions.php:277
+#: includes/functions.php:275
 #: src/blocks/Breadcrumb/render.php:237
 #: assets/build/index.js:1
 #: src/components/ProPreviews/AssistantWidgetPanels/PreferencePanel/PreferenceSettings.js:33
@@ -304,7 +304,7 @@ msgstr ""
 #: includes/Admin/Menu.php:178
 #: includes/Dokan/VendorDashboard.php:65
 #: includes/Elementor/Widgets/DocsBreadcrumb.php:367
-#: includes/functions.php:238
+#: includes/functions.php:236
 msgid "Docs"
 msgstr ""
 
@@ -442,8 +442,8 @@ msgstr ""
 
 #: includes/Ajax.php:205
 #: includes/Ajax.php:548
-#: includes/API/API.php:1393
-#: includes/API/API.php:1409
+#: includes/API/API.php:1394
+#: includes/API/API.php:1410
 msgid "Sorry, we have already recorded your feedback!"
 msgstr ""
 
@@ -467,7 +467,7 @@ msgstr ""
 #: includes/Ajax.php:748
 #: includes/Ajax.php:792
 #: includes/API/API.php:1008
-#: includes/API/API.php:3278
+#: includes/API/API.php:3279
 msgid "Too many requests. Please try again later."
 msgstr ""
 
@@ -651,7 +651,7 @@ msgstr ""
 
 #: includes/API/API.php:861
 #: includes/API/API.php:888
-#: includes/API/API.php:1387
+#: includes/API/API.php:1388
 msgid "You are not currently logged in."
 msgstr ""
 
@@ -668,294 +668,294 @@ msgstr ""
 msgid "Invalid doc ID."
 msgstr ""
 
-#: includes/API/API.php:1264
+#: includes/API/API.php:1265
 msgid "The page number requested is larger than the number of pages available."
 msgstr ""
 
-#: includes/API/API.php:1352
+#: includes/API/API.php:1353
 msgid "No name given"
 msgstr ""
 
-#: includes/API/API.php:1356
+#: includes/API/API.php:1357
 msgid "No email given"
 msgstr ""
 
-#: includes/API/API.php:1378
+#: includes/API/API.php:1379
 msgid "Doc status not valid for update helpful data"
 msgstr ""
 
-#: includes/API/API.php:1463
-#: includes/API/API.php:1477
-#: includes/API/API.php:1486
-#: includes/API/API.php:1496
+#: includes/API/API.php:1464
+#: includes/API/API.php:1478
+#: includes/API/API.php:1487
+#: includes/API/API.php:1497
 msgid "Sorry, you are not allowed to view this documentation."
 msgstr ""
 
-#: includes/API/API.php:1545
+#: includes/API/API.php:1546
 msgid "You cannot delete the documentation resource."
 msgstr ""
 
-#: includes/API/API.php:1552
+#: includes/API/API.php:1553
 msgid "This documentation contains articles you cannot delete."
 msgstr ""
 
-#: includes/API/API.php:1573
+#: includes/API/API.php:1574
 msgid "Invalid Documentation."
 msgstr ""
 
-#: includes/API/API.php:1628
+#: includes/API/API.php:1629
 msgid "You cannot see promotion notices."
 msgstr ""
 
-#: includes/API/API.php:1733
+#: includes/API/API.php:1734
 msgid "You do not have permission to generate AI content."
 msgstr ""
 
-#: includes/API/API.php:1755
-#: includes/API/API.php:2125
+#: includes/API/API.php:1756
+#: includes/API/API.php:2126
 msgid "AI image analysis is a pro feature. Please upgrade to weDocs Pro to use this feature."
 msgstr ""
 
-#: includes/API/API.php:1763
+#: includes/API/API.php:1764
 msgid "You do not have permission to upload images."
 msgstr ""
 
-#: includes/API/API.php:1771
+#: includes/API/API.php:1772
 msgid "You do not have permission to upload files."
 msgstr ""
 
-#: includes/API/API.php:1798
+#: includes/API/API.php:1799
 msgid "No image file provided."
 msgstr ""
 
-#: includes/API/API.php:1852
+#: includes/API/API.php:1853
 msgid "File type validation failed. The file may be corrupted or malicious."
 msgstr ""
 
-#: includes/API/API.php:1865
+#: includes/API/API.php:1866
 msgid "Could not determine file type."
 msgstr ""
 
-#: includes/API/API.php:1874
+#: includes/API/API.php:1875
 msgid "Only PNG, JPG, and WEBP images are allowed."
 msgstr ""
 
-#: includes/API/API.php:1884
+#: includes/API/API.php:1885
 msgid "File is not a valid image."
 msgstr ""
 
-#: includes/API/API.php:1893
+#: includes/API/API.php:1894
 msgid "Image dimensions are too large. Maximum 10000x10000 pixels."
 msgstr ""
 
 #. translators: %s: Maximum file size in MB or KB
-#: includes/API/API.php:1913
+#: includes/API/API.php:1914
 #, php-format
 msgid "Image must be under %s."
 msgstr ""
 
-#: includes/API/API.php:2099
+#: includes/API/API.php:2100
 msgid "Max tokens must be between 1 and 8000."
 msgstr ""
 
-#: includes/API/API.php:2107
+#: includes/API/API.php:2108
 msgid "Temperature must be between 0.0 and 2.0."
 msgstr ""
 
-#: includes/API/API.php:2116
+#: includes/API/API.php:2117
 msgid "Maximum 5 images allowed."
 msgstr ""
 
 #. translators: %d: attachment ID
-#: includes/API/API.php:2142
+#: includes/API/API.php:2143
 #, php-format
 msgid "Attachment ID %d not found."
 msgstr ""
 
 #. translators: %d: attachment ID
-#: includes/API/API.php:2155
+#: includes/API/API.php:2156
 #, php-format
 msgid "You do not have permission to analyze attachment ID %d."
 msgstr ""
 
-#: includes/API/API.php:2170
-#: includes/API/API.php:3332
+#: includes/API/API.php:2171
+#: includes/API/API.php:3333
 msgid "AI settings are not configured."
 msgstr ""
 
-#: includes/API/API.php:2184
-#: includes/API/API.php:3343
+#: includes/API/API.php:2185
+#: includes/API/API.php:3344
 msgid "AI provider is not configured or API key is missing."
 msgstr ""
 
-#: includes/API/API.php:2196
-#: includes/API/API.php:3354
+#: includes/API/API.php:2197
+#: includes/API/API.php:3355
 msgid "Invalid AI provider specified."
 msgstr ""
 
-#: includes/API/API.php:2212
-#: includes/API/API.php:3364
+#: includes/API/API.php:2213
+#: includes/API/API.php:3365
 msgid "AI model is not specified."
 msgstr ""
 
-#: includes/API/API.php:2224
+#: includes/API/API.php:2225
 msgid "Selected model does not support image analysis. Please select a vision-capable model."
 msgstr ""
 
-#: includes/API/API.php:2238
+#: includes/API/API.php:2239
 msgid "You are an expert documentation assistant. Generate detailed, comprehensive, and well-structured documentation using HTML tags (h2, h3, h4, p, ul, ol, strong, code, span class='highlight'). Adapt your tone and style to match the content type — technical, informational, policy, or general. Write thorough content with multiple paragraphs per section, aiming for depth and completeness. If screenshots are provided, use them to understand the context and write accurately — but never include image tags in your output. Only return the inner HTML content body, no document structure tags. Follow the user's instructions as the primary directive for what to generate."
 msgstr ""
 
-#: includes/API/API.php:2301
+#: includes/API/API.php:2302
 msgid "The request took too long to complete. Please try again with a shorter prompt."
 msgstr ""
 
-#: includes/API/API.php:2345
+#: includes/API/API.php:2346
 msgid "Unsupported AI provider"
 msgstr ""
 
-#: includes/API/API.php:2371
+#: includes/API/API.php:2372
 msgid "OpenAI API key is missing or invalid"
 msgstr ""
 
-#: includes/API/API.php:2450
-#: includes/API/API.php:2572
-#: includes/API/API.php:2707
+#: includes/API/API.php:2451
+#: includes/API/API.php:2573
+#: includes/API/API.php:2708
 msgid "The request took too long. Please try again with a shorter prompt or check your connection."
 msgstr ""
 
-#: includes/API/API.php:2453
+#: includes/API/API.php:2454
 #, php-format
 msgid "OpenAI API error: %s"
 msgstr ""
 
-#: includes/API/API.php:2473
+#: includes/API/API.php:2474
 msgid "Invalid OpenAI API response"
 msgstr ""
 
-#: includes/API/API.php:2499
+#: includes/API/API.php:2500
 msgid "Anthropic API key is missing or invalid"
 msgstr ""
 
-#: includes/API/API.php:2575
+#: includes/API/API.php:2576
 #, php-format
 msgid "Anthropic API error: %s"
 msgstr ""
 
-#: includes/API/API.php:2595
+#: includes/API/API.php:2596
 msgid "Invalid Anthropic API response"
 msgstr ""
 
-#: includes/API/API.php:2621
+#: includes/API/API.php:2622
 msgid "Google API key is missing or invalid"
 msgstr ""
 
-#: includes/API/API.php:2710
+#: includes/API/API.php:2711
 #, php-format
 msgid "Google API error: %s"
 msgstr ""
 
-#: includes/API/API.php:2719
+#: includes/API/API.php:2720
 msgid "Google API request failed"
 msgstr ""
 
-#: includes/API/API.php:2738
+#: includes/API/API.php:2739
 msgid "Invalid Google API response"
 msgstr ""
 
-#: includes/API/API.php:2754
+#: includes/API/API.php:2755
 #, php-format
 msgid "%s API request failed"
 msgstr ""
 
-#: includes/API/API.php:2759
-#: includes/API/API.php:2764
+#: includes/API/API.php:2760
+#: includes/API/API.php:2765
 #, php-format
 msgid "Invalid %s API key. Please check your API key in the AI settings."
 msgstr ""
 
-#: includes/API/API.php:2761
-#: includes/API/API.php:2766
+#: includes/API/API.php:2762
+#: includes/API/API.php:2767
 #, php-format
 msgid "Authentication failed. Please verify your %s API key is correct."
 msgstr ""
 
-#: includes/API/API.php:2768
+#: includes/API/API.php:2769
 msgid "Rate limit exceeded. Please wait a moment and try again."
 msgstr ""
 
-#: includes/API/API.php:2770
+#: includes/API/API.php:2771
 #, php-format
 msgid "%s service is temporarily unavailable. Please try again later."
 msgstr ""
 
-#: includes/API/API.php:2774
+#: includes/API/API.php:2775
 #, php-format
 msgid "%s API error: %s"
 msgstr ""
 
-#: includes/API/API.php:2802
+#: includes/API/API.php:2803
 msgid "Invalid AI provider."
 msgstr ""
 
-#: includes/API/API.php:2898
+#: includes/API/API.php:2899
 msgid "Dynamic model listing is not supported for this provider."
 msgstr ""
 
 #. translators: %d: HTTP status code
-#: includes/API/API.php:2934
+#: includes/API/API.php:2935
 #, php-format
 msgid "OpenAI API returned HTTP %d."
 msgstr ""
 
 #. translators: %d: HTTP status code
-#: includes/API/API.php:3017
+#: includes/API/API.php:3018
 #, php-format
 msgid "Anthropic API returned HTTP %d."
 msgstr ""
 
 #. translators: %d: HTTP status code
-#: includes/API/API.php:3070
+#: includes/API/API.php:3071
 #, php-format
 msgid "Google API returned HTTP %d."
 msgstr ""
 
-#: includes/API/API.php:3122
-#: includes/API/API.php:3152
-#: includes/API/API.php:3181
-#: includes/API/API.php:3220
-#: includes/API/API.php:3236
-#: includes/API/API.php:3263
-#: includes/API/API.php:3300
+#: includes/API/API.php:3123
+#: includes/API/API.php:3153
+#: includes/API/API.php:3182
+#: includes/API/API.php:3221
+#: includes/API/API.php:3237
+#: includes/API/API.php:3264
+#: includes/API/API.php:3301
 msgid "Invalid documentation post."
 msgstr ""
 
-#: includes/API/API.php:3161
+#: includes/API/API.php:3162
 msgid "Summary saved successfully."
 msgstr ""
 
-#: includes/API/API.php:3190
+#: includes/API/API.php:3191
 msgid "Summary deleted successfully."
 msgstr ""
 
-#: includes/API/API.php:3240
+#: includes/API/API.php:3241
 msgid "You are not allowed to change this summary."
 msgstr ""
 
-#: includes/API/API.php:3273
+#: includes/API/API.php:3274
 msgid "You are not allowed to generate this summary."
 msgstr ""
 
-#: includes/API/API.php:3312
+#: includes/API/API.php:3313
 msgid "Cannot generate summary for empty content."
 msgstr ""
 
-#: includes/API/API.php:3319
+#: includes/API/API.php:3320
 #, php-format
 msgid "Please create a concise summary (2-3 sentences, maximum 150 words) of the following documentation article titled \"%s\":\\n\\n%s"
 msgstr ""
 
-#: includes/API/API.php:3324
+#: includes/API/API.php:3325
 msgid "You are a technical documentation assistant. Create concise, accurate summaries that capture the key points of documentation articles. Keep summaries brief and to the point."
 msgstr ""
 
@@ -969,7 +969,7 @@ msgstr ""
 
 #: includes/API/SettingsApi.php:138
 #: includes/API/SettingsApi.php:155
-#: includes/DocVisibility.php:189
+#: includes/DocVisibility.php:270
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
 
@@ -3430,132 +3430,132 @@ msgstr ""
 msgid "Section: "
 msgstr ""
 
-#: includes/functions.php:493
+#: includes/functions.php:491
 msgid "Doc navigation"
 msgstr ""
 
-#: includes/functions.php:688
+#: includes/functions.php:686
 #, php-format
 msgid "[%1$s] New Doc Feedback: \"%2$s\""
 msgstr ""
 
 #. translators: %s: doc title.
-#: includes/functions.php:692
+#: includes/functions.php:690
 #, php-format
 msgid "New feedback on your doc \"%s\""
 msgstr ""
 
-#: includes/functions.php:693
+#: includes/functions.php:691
 #, php-format
 msgid "Author: %1$s (IP: %2$s)"
 msgstr ""
 
-#: includes/functions.php:694
+#: includes/functions.php:692
 #, php-format
 msgid "Email: %s"
 msgstr ""
 
-#: includes/functions.php:695
+#: includes/functions.php:693
 #, php-format
 msgid "Feedback: %s"
 msgstr ""
 
-#: includes/functions.php:696
+#: includes/functions.php:694
 #, php-format
 msgid "Doc Permalink: %s"
 msgstr ""
 
-#: includes/functions.php:697
+#: includes/functions.php:695
 #, php-format
 msgid "Edit Doc: %s"
 msgstr ""
 
-#: includes/functions.php:1217
+#: includes/functions.php:1215
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:44
 msgid "Upgrade to"
 msgstr ""
 
-#: includes/functions.php:1218
+#: includes/functions.php:1216
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:45
 msgid "to experience even more Powerful features 🎉"
 msgstr ""
 
-#: includes/functions.php:1221
+#: includes/functions.php:1219
 msgid "Role based permission management "
 msgstr ""
 
-#: includes/functions.php:1222
+#: includes/functions.php:1220
 msgid "or viewing, managing, and configuring permission settings."
 msgstr ""
 
-#: includes/functions.php:1225
+#: includes/functions.php:1223
 msgid "Arrange content automatically or manually "
 msgstr ""
 
-#: includes/functions.php:1226
+#: includes/functions.php:1224
 msgid "giving you full control over its presentation."
 msgstr ""
 
-#: includes/functions.php:1229
+#: includes/functions.php:1227
 msgid "Personalize messaging tab with custom titles "
 msgstr ""
 
-#: includes/functions.php:1230
+#: includes/functions.php:1228
 msgid "and messages for seamless communication."
 msgstr ""
 
 #. translators: Full sentence combining: Customize with design widgets, colors, and pre-built options for an appealing interface.
-#: includes/functions.php:1236
+#: includes/functions.php:1234
 #, php-format
 msgid "%1$s %2$s %3$s"
 msgstr ""
 
-#: includes/functions.php:1237
+#: includes/functions.php:1235
 msgid "Customize with"
 msgstr ""
 
-#: includes/functions.php:1238
+#: includes/functions.php:1236
 msgid "design widgets, colors, and pre-built options"
 msgstr ""
 
-#: includes/functions.php:1239
+#: includes/functions.php:1237
 msgid "for an appealing interface."
 msgstr ""
 
-#: includes/functions.php:1243
+#: includes/functions.php:1241
 msgid "Get assisted by A.I. Powered Chatbot "
 msgstr ""
 
-#: includes/functions.php:1244
+#: includes/functions.php:1242
 msgid "24/7 with updated information and support."
 msgstr ""
 
-#: includes/functions.php:1247
+#: includes/functions.php:1245
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:47
 msgid "Get weDocs Pro"
 msgstr ""
 
-#: includes/functions.php:1250
+#: includes/functions.php:1248
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:50
 msgid "10,000+ successful businesses"
 msgstr ""
 
-#: includes/functions.php:1251
+#: includes/functions.php:1249
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:51
 msgid "14 days no questions asked refund policy"
 msgstr ""
 
-#: includes/functions.php:1252
+#: includes/functions.php:1250
 #: assets/build/index.js:1
 #: assets/build/upsell.js:1
 #: src/components/ProPreviews/common/UpgradePopup.js:52

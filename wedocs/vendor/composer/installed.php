@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'tareq1988/wedocs',
-        'pretty_version' => 'v2.6.5',
-        'version' => '2.6.5.0',
-        'reference' => '1771ed6a63bfdd2df66b7dbb98bb8d46a1a52199',
+        'pretty_version' => 'v2.6.6',
+        'version' => '2.6.6.0',
+        'reference' => '1829861e1240bcbbd5672900274c1a524c8e3af3',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'tareq1988/wedocs' => array(
-            'pretty_version' => 'v2.6.5',
-            'version' => '2.6.5.0',
-            'reference' => '1771ed6a63bfdd2df66b7dbb98bb8d46a1a52199',
+            'pretty_version' => 'v2.6.6',
+            'version' => '2.6.6.0',
+            'reference' => '1829861e1240bcbbd5672900274c1a524c8e3af3',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
