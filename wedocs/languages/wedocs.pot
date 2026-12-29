@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-24T09:26:49+00:00\n"
-"Project-Id-Version: weDocs 2.6.6\n"
+"POT-Creation-Date: 2026-12-29T05:12:43+00:00\n"
+"Project-Id-Version: weDocs 2.6.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wedocs-plugin\n"
 "X-Domain: wedocs\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -213,7 +213,7 @@ msgid "Search failed. Please try again."
 msgstr ""
 
 #: assets/build/blocks/QuickSearch/templates/search-results.php:17
-#: includes/Ajax.php:654
+#: includes/Ajax.php:659
 #: src/blocks/QuickSearch/templates/search-results.php:17
 msgid "No results found. Try different keywords."
 msgstr ""
@@ -395,7 +395,7 @@ msgid "Premium"
 msgstr ""
 
 #: includes/Admin/Migrate.php:65
-#: includes/Ajax.php:488
+#: includes/Ajax.php:492
 msgid "Security verification failed."
 msgstr ""
 
@@ -441,7 +441,7 @@ msgid "Invalid post."
 msgstr ""
 
 #: includes/Ajax.php:205
-#: includes/Ajax.php:548
+#: includes/Ajax.php:552
 #: includes/API/API.php:1394
 #: includes/API/API.php:1410
 msgid "Sorry, we have already recorded your feedback!"
@@ -464,8 +464,8 @@ msgid "Please provide the message details."
 msgstr ""
 
 #: includes/Ajax.php:257
-#: includes/Ajax.php:748
-#: includes/Ajax.php:792
+#: includes/Ajax.php:753
+#: includes/Ajax.php:797
 #: includes/API/API.php:1008
 #: includes/API/API.php:3279
 msgid "Too many requests. Please try again later."
@@ -480,78 +480,78 @@ msgstr ""
 msgid "Thanks for your feedback."
 msgstr ""
 
-#: includes/Ajax.php:401
+#: includes/Ajax.php:405
 msgid "No more docs found."
 msgstr ""
 
-#: includes/Ajax.php:499
+#: includes/Ajax.php:503
 msgid "Invalid voting data."
 msgstr ""
 
-#: includes/Ajax.php:506
-#: includes/Ajax.php:694
-#: includes/Ajax.php:760
+#: includes/Ajax.php:510
+#: includes/Ajax.php:699
+#: includes/Ajax.php:765
 msgid "Invalid post type."
 msgstr ""
 
-#: includes/Ajax.php:517
+#: includes/Ajax.php:521
 msgid "You must be logged in to vote."
 msgstr ""
 
-#: includes/Ajax.php:582
+#: includes/Ajax.php:586
 #: includes/Elementor/Widgets/WasThisHelpful.php:104
 msgid "Thank you for your feedback!"
 msgstr ""
 
-#: includes/Ajax.php:619
+#: includes/Ajax.php:623
 msgid "Query must be at least 2 characters long."
 msgstr ""
 
-#: includes/Ajax.php:671
+#: includes/Ajax.php:676
 msgid "Template not found."
 msgstr ""
 
-#: includes/Ajax.php:689
+#: includes/Ajax.php:694
 msgid "Invalid vote."
 msgstr ""
 
-#: includes/Ajax.php:715
+#: includes/Ajax.php:720
 msgid "You have already voted on this article."
 msgstr ""
 
-#: includes/Ajax.php:755
+#: includes/Ajax.php:760
 msgid "Invalid feedback."
 msgstr ""
 
-#: includes/Ajax.php:786
+#: includes/Ajax.php:791
 msgid "Security check failed."
 msgstr ""
 
-#: includes/Ajax.php:805
+#: includes/Ajax.php:810
 msgid "Message is required."
 msgstr ""
 
 #. translators: %s: title of the page the request was sent from.
-#: includes/Ajax.php:819
+#: includes/Ajax.php:824
 #, php-format
 msgid "[weDocs] Support request from %s"
 msgstr ""
 
 #. translators: %s: submitted name.
-#: includes/Ajax.php:822
+#: includes/Ajax.php:827
 #, php-format
 msgid ""
 "Name: %s\n"
 ""
 msgstr ""
 
-#: includes/Ajax.php:822
-#: includes/Ajax.php:824
+#: includes/Ajax.php:827
+#: includes/Ajax.php:829
 msgid "Not provided"
 msgstr ""
 
 #. translators: %s: submitted email address.
-#: includes/Ajax.php:824
+#: includes/Ajax.php:829
 #, php-format
 msgid ""
 "Email: %s\n"
@@ -559,7 +559,7 @@ msgid ""
 msgstr ""
 
 #. translators: 1: page title, 2: page URL.
-#: includes/Ajax.php:826
+#: includes/Ajax.php:831
 #, php-format
 msgid ""
 "Page: %1$s (%2$s)\n"
@@ -568,18 +568,18 @@ msgid ""
 msgstr ""
 
 #. translators: %s: submitted message body.
-#: includes/Ajax.php:828
+#: includes/Ajax.php:833
 #, php-format
 msgid ""
 "Message:\n"
 "%s"
 msgstr ""
 
-#: includes/Ajax.php:850
+#: includes/Ajax.php:855
 msgid "Failed to send email. Please try again."
 msgstr ""
 
-#: includes/Ajax.php:964
+#: includes/Ajax.php:969
 #: includes/Elementor/Widgets/NeedHelp.php:21
 msgid "weDocs - Need More Help"
 msgstr ""
@@ -969,7 +969,7 @@ msgstr ""
 
 #: includes/API/SettingsApi.php:138
 #: includes/API/SettingsApi.php:155
-#: includes/DocVisibility.php:270
+#: includes/DocVisibility.php:377
 msgid "Sorry, you are not allowed to do that."
 msgstr ""
 
